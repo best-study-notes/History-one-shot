@@ -1,0 +1,2425 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histofy One Liner 1000 Question Answer</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+            color: #333333;
+        }
+
+        /* pastel gradient header */
+        .header {
+            background: linear-gradient(to top, #d8bfd8, #b0e0e6, #98fb98);
+            background-size: cover;
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            border-bottom: 6px solid rgba(255,255,255,0.3);
+        }
+
+        .main-heading {
+            font-size: 62px;
+            margin: 15px 0;
+            color: #1e3a8a;
+            font-weight: 900;
+            letter-spacing: 4px;
+            text-shadow: 2px 2px 6px rgba(255,255,255,0.7);
+        }
+
+        .sub-heading1 {
+            font-size: 48px;
+            margin: 15px 0;
+            color: #b8860b;
+            font-weight: 900;
+            text-shadow: 2px 2px 6px rgba(255,255,255,0.6);
+        }
+
+        .sub-heading2 {
+            font-size: 48px;
+            margin: 15px 0;
+            color: #2d5aa0;
+            font-weight: 900;
+            text-shadow: 2px 2px 6px rgba(255,255,255,0.6);
+        }
+
+        .exams {
+            font-size: 38px;
+            margin: 25px 0;
+            color: #006400;
+            font-weight: 800;
+            text-shadow: 1px 1px 5px rgba(255,255,255,0.7);
+        }
+
+        .topics {
+            font-size: 38px;
+            margin: 20px 0;
+            color: #483d8b;
+            font-weight: 800;
+            text-shadow: 1px 1px 5px rgba(255,255,255,0.7);
+        }
+
+        .by {
+            font-size: 38px;
+            margin-top: 30px;
+            color: #b8860b;
+            font-weight: 800;
+            text-shadow: 1px 1px 5px rgba(255,255,255,0.7);
+        }
+
+        .header img {
+            width: 140px;
+            position: absolute;
+            top: 40px;
+            right: 50px;
+            border-radius: 15px;
+            border: 6px solid #ffffff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+       /* टॉपिक टाइटल बॉक्स - अब पूरी तरह सेंटर और चौड़ा */
+.topic-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 60px auto 50px auto;
+    padding: 30px 60px; /* थोड़ा ज्यादा padding चौड़ाई के लिए */
+    max-width: 1100px; /* चौड़ा max-width */
+    width: 95%; /* 90% से 95% - ज्यादा स्प्रेड */
+    background: linear-gradient(135deg, #e0f2fe 0%, #fde68a 50%, #f9a825 100%); /* स्मूद ग्रेडिएंट */
+    border-radius: 30px; /* थोड़ा बड़ा राउंडेड */
+    border: 5px solid #0d6efd;
+    box-shadow: 0 15px 40px rgba(13, 110, 253, 0.3), /* ज्यादा डेप्थ */
+                inset 0 2px 10px rgba(255, 255, 255, 0.5); /* इनसाइड ग्लो */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* हॉवर इफेक्ट */
+}
+
+.topic-box:hover {
+    transform: translateY(-5px); /* हॉवर पर लिफ्ट */
+    box-shadow: 0 20px 50px rgba(13, 110, 253, 0.4);
+}
+
+.topic-title {
+    color: #1e3a8a;
+    font-size: 52px; /* बड़े स्क्रीन के लिए */
+    font-weight: bold;
+    margin: 0;
+    text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.8);
+    letter-spacing: 1px; /* थोड़ा स्पेसिंग टाइटल को क्लीन लुक */
+}
+
+/* कंटेनर - बॉक्स के साथ मैचिंग */
+.container {
+    max-width: 1200px;
+    margin: 0 auto 80px auto; /* बॉक्स के बाद स्पेस */
+    background: #ffffff;
+    padding: 60px 80px; /* थोड़ा कम padding अगर जरूरी */
+    border-radius: 25px;
+    box-shadow: 0 0 35px rgba(0, 0, 0, 0.15);
+    border: 3px solid #dee2e6;
+}
+
+/* मोबाइल रेस्पॉन्सिव - छोटे स्क्रीन पर adjust */
+@media (max-width: 768px) {
+    .topic-box {
+        width: 98%; /* मोबाइल पर फुल चौड़ा */
+        padding: 20px 30px;
+        margin: 30px auto 30px auto;
+    }
+    .topic-title {
+        font-size: 36px; /* छोटा फॉन्ट मोबाइल पर */
+    }
+    .container {
+        padding: 40px 20px;
+        margin-bottom: 40px;
+    }
+}
+
+        .question {
+            font-size: 34px;
+            font-weight: bold;
+            margin: 50px 0;
+            line-height: 2.3;
+            color: #333333;
+        }
+
+        .num {
+            color: #fd7e14;
+            font-size: 42px;
+            font-weight: bold;
+        }
+
+        .arrow {
+            color: #d50000;
+            font-weight: bold;
+            font-size: 48px;
+            margin-right: 10px;
+        }
+
+        .ans-text {
+    color: #ffffff;   /* white */
+    font-weight: bold;
+    font-size: 36px;
+}
+
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 120px;
+            font-size: 34px;
+            color: #0d6efd;
+            font-weight: bold;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="main-heading">BEST STUDY NOTES</div>
+        <div class="sub-heading1">ALL EXAMS के लिए History ONE-LINER</div>
+        <div class="sub-heading2">1000 + Questions-Answer</div>
+        <div class="exams">SSC • Banking • Railway • UPSC • Defence • TET</div>
+        <div class="topics">30 Topics + 30 Qustions = 900 Most Important Que.</div>
+        <div class="by">By – Best Study Notes</div>
+    </div>
+</div>
+<h2 style="text-align:center;color:#d50000;font-size:2.5rem;margin:40px 0 30px;">
+30 सबसे महत्वपूर्ण SSC Polity टॉपिक्स
+</h2>
+
+
+<div style="text-align:center;">
+    <<ol style="
+    font-size:1.6rem;
+    font-weight:bold;
+    line-height:2.4rem;
+    color:#d50000;
+    display:inline-block;
+    text-align:left;
+">
+  <li>TOPIC 1: इतिहास के स्रोत (प्राचीन भारत)</li>
+<li>TOPIC 2: प्रागैतिहासिक काल (पुरापाषाण–नवपाषाण)</li>
+<li>TOPIC 3: सिंधु घाटी सभ्यता</li>
+<li>TOPIC 4: वैदिक काल (ऋग्वैदिक एवं उत्तरवैदिक)</li>
+<li>TOPIC 5: महाजनपद काल</li>
+<li>TOPIC 6: जैन एवं बौद्ध धर्म</li>
+<li>TOPIC 7: मौर्य साम्राज्य</li>
+<li>TOPIC 8: गुप्त साम्राज्य</li>
+<li>TOPIC 9: हर्षवर्धन एवं दक्षिण भारत के राज्य</li>
+<li>TOPIC 10: प्रारंभिक मध्यकालीन भारत</li>
+<li>TOPIC 11: दिल्ली सल्तनत</li>
+<li>TOPIC 12: मुगल साम्राज्य</li>
+<li>TOPIC 13: विजयनगर एवं बहमनी साम्राज्य</li>
+<li>TOPIC 14: मराठा साम्राज्य</li>
+<li>TOPIC 15: यूरोपीय शक्तियों का आगमन</li>
+<li>TOPIC 16: ब्रिटिश ईस्ट इंडिया कंपनी</li>
+<li>TOPIC 17: भारत में महिला सुधार आंदोलन</li>
+<li>TOPIC 18: भारतीय शिक्षा प्रणाली का विकास</li>
+<li>TOPIC 19: 1857 का विद्रोह</li>
+<li>TOPIC 20: सामाजिक-धार्मिक सुधार आंदोलन</li>
+<li>TOPIC 21: भारतीय राष्ट्रीय आंदोलन</li>
+<li>TOPIC 22: स्वतंत्रता एवं विभाजन (1947)</li>
+<li>TOPIC 23: विश्व इतिहास (संक्षेप)</li>
+<li>TOPIC 24: कला एवं संस्कृति</li>
+<li>TOPIC 25: क्रांतिकारी आंदोलन</li>
+<li>TOPIC 26: संवैधानिक विकास (1773–1935)</li>
+<li>TOPIC 27: विदेशी यात्री</li>
+<li>TOPIC 28: ऐतिहासिक स्मारक एवं उनके निर्माता</li>
+<li>TOPIC 29: विश्व युद्ध (प्रथम एवं द्वितीय)</li>
+<li>TOPIC 30: भारतीय प्रेस एवं समाचार पत्रों का इतिहास</li>
+
+    </div>
+</div>
+<!-- Topic 1: Sources of Ancient Indian History -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 1: प्राचीन भारत के इतिहास के स्रोत</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> प्राचीन भारत के इतिहास के अध्ययन के लिए मुख्यतः किन दो प्रकार के स्रोत माने जाते हैं?<br><span class="arrow">→</span><span class="ans-text">पुरातात्विक स्रोत और साहित्यिक स्रोत</span></div>
+
+  <div class="question"><span class="num">2.</span> अभिलेख, सिक्के और स्मारक किस प्रकार के ऐतिहासिक स्रोतों में आते हैं?<br><span class="arrow">→</span><span class="ans-text">पुरातात्विक स्रोत</span></div>
+
+  <div class="question"><span class="num">3.</span> पुरातात्विक स्रोतों के अध्ययन से संबंधित विज्ञान को क्या कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">पुरातत्व</span></div>
+
+  <div class="question"><span class="num">4.</span> अशोक के अभिलेख किस लिपि में लिखे गए हैं?<br><span class="arrow">→</span><span class="ans-text">ब्राह्मी और खरोष्ठी</span></div>
+
+  <div class="question"><span class="num">5.</span> सिक्कों के अध्ययन से संबंधित विज्ञान को क्या कहते हैं?<br><span class="arrow">→</span><span class="ans-text">मुद्राशास्त्र (Numismatics)</span></div>
+
+  <div class="question"><span class="num">6.</span> मुहरें (Seals) किस सभ्यता से संबंधित प्रमुख पुरातात्विक स्रोत हैं?<br><span class="arrow">→</span><span class="ans-text">सिंधु घाटी सभ्यता</span></div>
+
+  <div class="question"><span class="num">7.</span> ताम्रपत्र किस प्रकार का ऐतिहासिक स्रोत है?<br><span class="arrow">→</span><span class="ans-text">पुरातात्विक स्रोत</span></div>
+
+  <div class="question"><span class="num">8.</span> वेद, उपनिषद और पुराण किस श्रेणी के स्रोतों में आते हैं?<br><span class="arrow">→</span><span class="ans-text">साहित्यिक स्रोत</span></div>
+
+  <div class="question"><span class="num">9.</span> ऋग्वेद किस भाषा में लिखा गया है?<br><span class="arrow">→</span><span class="ans-text">संस्कृत</span></div>
+
+  <div class="question"><span class="num">10.</span> बौद्ध साहित्य के प्रमुख ग्रंथों को किस नाम से जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">त्रिपिटक</span></div>
+
+  <div class="question"><span class="num">11.</span> जैन साहित्य का सबसे प्राचीन ग्रंथ कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">आगम</span></div>
+
+  <div class="question"><span class="num">12.</span> विदेशी यात्रियों के विवरण किस प्रकार के ऐतिहासिक स्रोत माने जाते हैं?<br><span class="arrow">→</span><span class="ans-text">साहित्यिक स्रोत</span></div>
+
+  <div class="question"><span class="num">13.</span> भारत की यात्रा करने वाला पहला यूनानी यात्री कौन था?<br><span class="arrow">→</span><span class="ans-text">मेगास्थनीज</span></div>
+
+  <div class="question"><span class="num">14.</span> मेगास्थनीज की पुस्तक का नाम क्या है?<br><span class="arrow">→</span><span class="ans-text">इंडिका</span></div>
+
+  <div class="question"><span class="num">15.</span> फाह्यान और ह्वेनसांग किस देश के यात्री थे?<br><span class="arrow">→</span><span class="ans-text">चीन</span></div>
+
+  <div class="question"><span class="num">16.</span> ह्वेनसांग किस भारतीय शासक के काल में भारत आया था?<br><span class="arrow">→</span><span class="ans-text">हर्षवर्धन</span></div>
+
+  <div class="question"><span class="num">17.</span> इतिहास लेखन के लिए सबसे विश्वसनीय स्रोत कौन-सा माना जाता है?<br><span class="arrow">→</span><span class="ans-text">पुरातात्विक स्रोत</span></div>
+
+  <div class="question"><span class="num">18.</span> शिलालेख किस प्रकार के स्रोत का उदाहरण हैं?<br><span class="arrow">→</span><span class="ans-text">पुरातात्विक स्रोत</span></div>
+
+  <div class="question"><span class="num">19.</span> प्राचीन भारत के इतिहास में काल निर्धारण में किस स्रोत की विशेष भूमिका है?<br><span class="arrow">→</span><span class="ans-text">अभिलेख</span></div>
+
+  <div class="question"><span class="num">20.</span> पुराणों की संख्या कितनी मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">18</span></div>
+
+  <div class="question"><span class="num">21.</span> स्मारक जैसे स्तूप और मंदिर किस स्रोत के अंतर्गत आते हैं?<br><span class="arrow">→</span><span class="ans-text">पुरातात्विक स्रोत</span></div>
+
+  <div class="question"><span class="num">22.</span> इतिहास के अध्ययन में कार्बन-14 विधि का उपयोग किस लिए होता है?<br><span class="arrow">→</span><span class="ans-text">काल निर्धारण के लिए</span></div>
+
+  <div class="question"><span class="num">23.</span> अभिलेखों की भाषा पढ़ने के विज्ञान को क्या कहते हैं?<br><span class="arrow">→</span><span class="ans-text">एपिग्राफी</span></div>
+
+  <div class="question"><span class="num">24.</span> प्राचीन भारत में सबसे अधिक प्रयुक्त लेखन सामग्री क्या थी?<br><span class="arrow">→</span><span class="ans-text">ताम्रपत्र और भोजपत्र</span></div>
+
+  <div class="question"><span class="num">25.</span> ऐतिहासिक स्रोतों में नाटकों और काव्यों को किस श्रेणी में रखा जाता है?<br><span class="arrow">→</span><span class="ans-text">साहित्यिक स्रोत</span></div>
+
+  <div class="question"><span class="num">26.</span> रामायण और महाभारत किस प्रकार के स्रोत हैं?<br><span class="arrow">→</span><span class="ans-text">साहित्यिक स्रोत</span></div>
+
+  <div class="question"><span class="num">27.</span> प्राचीन भारत के सामाजिक जीवन की जानकारी किस स्रोत से अधिक मिलती है?<br><span class="arrow">→</span><span class="ans-text">साहित्यिक स्रोत</span></div>
+
+  <div class="question"><span class="num">28.</span> आर्थिक स्थिति की जानकारी के लिए सबसे उपयोगी स्रोत कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">सिक्के</span></div>
+
+  <div class="question"><span class="num">29.</span> इतिहास के स्रोतों को कितनी मुख्य श्रेणियों में बाँटा गया है?<br><span class="arrow">→</span><span class="ans-text">दो</span></div>
+
+  <div class="question"><span class="num">30.</span> प्राचीन भारत के इतिहास के पुनर्निर्माण में विदेशी यात्रियों के विवरण क्यों महत्वपूर्ण हैं?<br><span class="arrow">→</span><span class="ans-text">समकालीन समाज और प्रशासन की जानकारी के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 2: प्रागैतिहासिक काल (Prehistoric Period of India) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 2: प्रागैतिहासिक काल</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> प्रागैतिहासिक काल किसे कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">लिपि के आविष्कार से पूर्व का काल</span></div>
+
+  <div class="question"><span class="num">2.</span> भारत में प्रागैतिहासिक काल का अध्ययन किस आधार पर किया जाता है?<br><span class="arrow">→</span><span class="ans-text">पत्थर के औजारों के आधार पर</span></div>
+
+  <div class="question"><span class="num">3.</span> पुरापाषाण काल के मानव का मुख्य जीवन निर्वाह साधन क्या था?<br><span class="arrow">→</span><span class="ans-text">शिकार एवं फल-संग्रह</span></div>
+
+  <div class="question"><span class="num">4.</span> पुरापाषाण काल के औजार किस पत्थर से बनाए जाते थे?<br><span class="arrow">→</span><span class="ans-text">क्वार्ट्जाइट</span></div>
+
+  <div class="question"><span class="num">5.</span> भारत में पुरापाषाण कालीन स्थलों में सबसे प्रसिद्ध स्थल कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">सोहन नदी घाटी</span></div>
+
+  <div class="question"><span class="num">6.</span> मध्यपाषाण काल की सबसे महत्वपूर्ण विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">सूक्ष्म पाषाण औजारों का प्रयोग</span></div>
+
+  <div class="question"><span class="num">7.</span> भारत में मध्यपाषाण काल के प्रमुख स्थल के रूप में किसे जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">भीमबेटका</span></div>
+
+  <div class="question"><span class="num">8.</span> नवपाषाण काल की सबसे महत्वपूर्ण उपलब्धि क्या मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">कृषि का आरंभ</span></div>
+
+  <div class="question"><span class="num">9.</span> नवपाषाण काल में मानव ने किस धातु का प्रयोग शुरू किया?<br><span class="arrow">→</span><span class="ans-text">किसी धातु का नहीं</span></div>
+
+  <div class="question"><span class="num">10.</span> नवपाषाण काल के लोग किस प्रकार के घरों में रहते थे?<br><span class="arrow">→</span><span class="ans-text">स्थायी घरों में</span></div>
+
+  <div class="question"><span class="num">11.</span> भारत में नवपाषाण काल का प्रमुख स्थल कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">मेहरगढ़</span></div>
+
+  <div class="question"><span class="num">12.</span> अग्नि का नियंत्रित उपयोग सबसे पहले किस काल में हुआ?<br><span class="arrow">→</span><span class="ans-text">पुरापाषाण काल</span></div>
+
+  <div class="question"><span class="num">13.</span> मध्यपाषाण काल में मानव ने किस कला का विकास किया?<br><span class="arrow">→</span><span class="ans-text">गुफा चित्रकला</span></div>
+
+  <div class="question"><span class="num">14.</span> भीमबेटका की गुफाएँ किस राज्य में स्थित हैं?<br><span class="arrow">→</span><span class="ans-text">मध्य प्रदेश</span></div>
+
+  <div class="question"><span class="num">15.</span> नवपाषाण काल में पशुपालन का आरंभ किसके साथ हुआ?<br><span class="arrow">→</span><span class="ans-text">कृषि के साथ</span></div>
+
+  <div class="question"><span class="num">16.</span> पुरापाषाण काल के मानव का जीवन कैसा था?<br><span class="arrow">→</span><span class="ans-text">घुमंतू जीवन</span></div>
+
+  <div class="question"><span class="num">17.</span> भारत में नवपाषाण कालीन स्थलों में बुर्जहोम किस राज्य में है?<br><span class="arrow">→</span><span class="ans-text">जम्मू और कश्मीर</span></div>
+
+  <div class="question"><span class="num">18.</span> पुरापाषाण काल को कितने भागों में बाँटा गया है?<br><span class="arrow">→</span><span class="ans-text">तीन भागों में</span></div>
+
+  <div class="question"><span class="num">19.</span> लघु पाषाण औजारों को क्या कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">माइक्रोलिथ</span></div>
+
+  <div class="question"><span class="num">20.</span> नवपाषाण काल में किस प्रकार के औजार बनाए गए?<br><span class="arrow">→</span><span class="ans-text">घिसे हुए पत्थर के औजार</span></div>
+
+  <div class="question"><span class="num">21.</span> मानव ने सबसे पहले किस काल में मिट्टी के बर्तन बनाए?<br><span class="arrow">→</span><span class="ans-text">नवपाषाण काल</span></div>
+
+  <div class="question"><span class="num">22.</span> मध्यपाषाण काल का कालक्रम लगभग किस समय से संबंधित है?<br><span class="arrow">→</span><span class="ans-text">10000 ईसा पूर्व से 6000 ईसा पूर्व</span></div>
+
+  <div class="question"><span class="num">23.</span> नवपाषाण काल में मानव ने किस फसल की खेती प्रारंभ की?<br><span class="arrow">→</span><span class="ans-text">गेहूँ और जौ</span></div>
+
+  <div class="question"><span class="num">24.</span> पुरापाषाण काल में प्रयुक्त मुख्य हथियार कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">हाथ कुल्हाड़ी</span></div>
+
+  <div class="question"><span class="num">25.</span> प्रागैतिहासिक काल के अध्ययन में किस विज्ञान की सहायता ली जाती है?<br><span class="arrow">→</span><span class="ans-text">पुरातत्व विज्ञान</span></div>
+
+  <div class="question"><span class="num">26.</span> नवपाषाण काल के लोग किस प्रकार का जीवन जीते थे?<br><span class="arrow">→</span><span class="ans-text">स्थायी एवं व्यवस्थित जीवन</span></div>
+
+  <div class="question"><span class="num">27.</span> मध्यपाषाण काल में किस पशु को पालतू बनाया गया?<br><span class="arrow">→</span><span class="ans-text">कुत्ता</span></div>
+
+  <div class="question"><span class="num">28.</span> भारत में नवपाषाण काल का सबसे प्राचीन स्थल कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">मेहरगढ़</span></div>
+
+  <div class="question"><span class="num">29.</span> प्रागैतिहासिक मानव के निवास स्थान क्या कहलाते हैं?<br><span class="arrow">→</span><span class="ans-text">गुफाएँ और चट्टान आश्रय</span></div>
+
+  <div class="question"><span class="num">30.</span> नवपाषाण काल को किस क्रांति से जोड़ा जाता है?<br><span class="arrow">→</span><span class="ans-text">कृषि क्रांति</span></div>
+
+</div>
+       
+</div>
+<!-- Topic 3: सिंधु घाटी सभ्यता (Indus Valley Civilization) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 3: सिंधु घाटी सभ्यता</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> सिंधु घाटी सभ्यता का काल सामान्यतः किस समय के बीच माना जाता है?<br><span class="arrow">→</span><span class="ans-text">लगभग 2500 ईसा पूर्व से 1750 ईसा पूर्व</span></div>
+
+  <div class="question"><span class="num">2.</span> सिंधु घाटी सभ्यता की खोज सर्वप्रथम किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1921 ईस्वी में</span></div>
+
+  <div class="question"><span class="num">3.</span> हड़प्पा स्थल की खोज किसने की थी?<br><span class="arrow">→</span><span class="ans-text">दयाराम साहनी</span></div>
+
+  <div class="question"><span class="num">4.</span> मोहनजोदड़ो स्थल की खोज किस पुरातत्वविद् ने की थी?<br><span class="arrow">→</span><span class="ans-text">आर. डी. बनर्जी</span></div>
+
+  <div class="question"><span class="num">5.</span> सिंधु घाटी सभ्यता मुख्यतः किस नदी प्रणाली के किनारे विकसित हुई थी?<br><span class="arrow">→</span><span class="ans-text">सिंधु नदी प्रणाली</span></div>
+
+  <div class="question"><span class="num">6.</span> सिंधु घाटी सभ्यता के नगर नियोजन की सबसे प्रमुख विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">सुसंगठित जल निकास प्रणाली</span></div>
+
+  <div class="question"><span class="num">7.</span> मोहनजोदड़ो का विशाल स्नानागार किस उद्देश्य से जुड़ा माना जाता है?<br><span class="arrow">→</span><span class="ans-text">धार्मिक स्नान</span></div>
+
+  <div class="question"><span class="num">8.</span> सिंधु घाटी सभ्यता के लोग किस धातु का ज्ञान रखते थे?<br><span class="arrow">→</span><span class="ans-text">ताँबा और काँसा</span></div>
+
+  <div class="question"><span class="num">9.</span> सिंधु घाटी सभ्यता को किस नाम से भी जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">हड़प्पा सभ्यता</span></div>
+
+  <div class="question"><span class="num">10.</span> हड़प्पा सभ्यता के लोग किस प्रकार के मकानों में रहते थे?<br><span class="arrow">→</span><span class="ans-text">पकी हुई ईंटों के मकानों में</span></div>
+
+  <div class="question"><span class="num">11.</span> सिंधु घाटी सभ्यता में प्रयुक्त ईंटों का अनुपात क्या था?<br><span class="arrow">→</span><span class="ans-text">1 : 2 : 4</span></div>
+
+  <div class="question"><span class="num">12.</span> हड़प्पा सभ्यता की लिपि किस प्रकार की थी?<br><span class="arrow">→</span><span class="ans-text">चित्रात्मक (अभी अपठित)</span></div>
+
+  <div class="question"><span class="num">13.</span> सिंधु घाटी सभ्यता की मुहरें सामान्यतः किस पदार्थ से बनी होती थीं?<br><span class="arrow">→</span><span class="ans-text">स्टीटाइट</span></div>
+
+  <div class="question"><span class="num">14.</span> सिंधु घाटी सभ्यता का सबसे बड़ा नगर कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">मोहनजोदड़ो</span></div>
+
+  <div class="question"><span class="num">15.</span> हड़प्पा सभ्यता के लोग मुख्य रूप से किस पेशे से जुड़े थे?<br><span class="arrow">→</span><span class="ans-text">कृषि और व्यापार</span></div>
+
+  <div class="question"><span class="num">16.</span> हड़प्पा सभ्यता में व्यापार के लिए किस प्रणाली का प्रयोग होता था?<br><span class="arrow">→</span><span class="ans-text">वस्तु विनिमय प्रणाली</span></div>
+
+  <div class="question"><span class="num">17.</span> लोथल बंदरगाह किस राज्य में स्थित है?<br><span class="arrow">→</span><span class="ans-text">गुजरात</span></div>
+
+  <div class="question"><span class="num">18.</span> सिंधु घाटी सभ्यता के लोग किस देवता की पूजा करते थे?<br><span class="arrow">→</span><span class="ans-text">पशुपति (आद्य शिव)</span></div>
+
+  <div class="question"><span class="num">19.</span> हड़प्पा सभ्यता में मातृदेवी की पूजा का प्रमाण किससे मिलता है?<br><span class="arrow">→</span><span class="ans-text">मृण्मूर्तियों से</span></div>
+
+  <div class="question"><span class="num">20.</span> सिंधु घाटी सभ्यता के लोग किस फसल की खेती करते थे?<br><span class="arrow">→</span><span class="ans-text">गेहूँ और जौ</span></div>
+
+  <div class="question"><span class="num">21.</span> कपास की खेती का सबसे प्राचीन प्रमाण किस सभ्यता से मिलता है?<br><span class="arrow">→</span><span class="ans-text">सिंधु घाटी सभ्यता</span></div>
+
+  <div class="question"><span class="num">22.</span> हड़प्पा सभ्यता में माप-तौल की इकाइयाँ किस आधार पर थीं?<br><span class="arrow">→</span><span class="ans-text">दशमलव प्रणाली पर</span></div>
+
+  <div class="question"><span class="num">23.</span> सिंधु घाटी सभ्यता के पतन का सबसे प्रमुख कारण क्या माना जाता है?<br><span class="arrow">→</span><span class="ans-text">जलवायु परिवर्तन</span></div>
+
+  <div class="question"><span class="num">24.</span> हड़प्पा सभ्यता में शवों का अंतिम संस्कार किस प्रकार किया जाता था?<br><span class="arrow">→</span><span class="ans-text">पूर्ण शव दफन</span></div>
+
+  <div class="question"><span class="num">25.</span> सिंधु घाटी सभ्यता के नगरों को सामान्यतः कितने भागों में विभाजित किया गया था?<br><span class="arrow">→</span><span class="ans-text">दो – दुर्ग क्षेत्र और निचला नगर</span></div>
+
+  <div class="question"><span class="num">26.</span> हड़प्पा सभ्यता में सार्वजनिक इमारतों का सबसे अच्छा उदाहरण कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">विशाल स्नानागार</span></div>
+
+  <div class="question"><span class="num">27.</span> सिंधु घाटी सभ्यता के लोग किस प्रकार की अर्थव्यवस्था अपनाते थे?<br><span class="arrow">→</span><span class="ans-text">कृषि आधारित अर्थव्यवस्था</span></div>
+
+  <div class="question"><span class="num">28.</span> हड़प्पा सभ्यता की सबसे प्रमुख विशेषता क्या मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">उन्नत नगर नियोजन</span></div>
+
+  <div class="question"><span class="num">29.</span> सिंधु घाटी सभ्यता के लोग किस प्रकार की लिपि का प्रयोग करते थे?<br><span class="arrow">→</span><span class="ans-text">चित्रलिपि</span></div>
+
+  <div class="question"><span class="num">30.</span> सिंधु घाटी सभ्यता का विस्तार मुख्यतः किन क्षेत्रों तक था?<br><span class="arrow">→</span><span class="ans-text">पंजाब, सिंध, बलूचिस्तान और गुजरात</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 4: वैदिक काल (Vedic Period) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 4: वैदिक काल</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> वैदिक काल को सामान्यतः किन दो भागों में विभाजित किया जाता है?<br><span class="arrow">→</span><span class="ans-text">ऋग्वैदिक काल और उत्तर वैदिक काल</span></div>
+
+  <div class="question"><span class="num">2.</span> ऋग्वैदिक काल का समय सामान्यतः किस अवधि से संबंधित माना जाता है?<br><span class="arrow">→</span><span class="ans-text">1500 ईसा पूर्व से 1000 ईसा पूर्व</span></div>
+
+  <div class="question"><span class="num">3.</span> उत्तर वैदिक काल का समय सामान्यतः किस अवधि से संबंधित माना जाता है?<br><span class="arrow">→</span><span class="ans-text">1000 ईसा पूर्व से 600 ईसा पूर्व</span></div>
+
+  <div class="question"><span class="num">4.</span> ऋग्वेद में कुल कितने सूक्त (मंत्र) हैं?<br><span class="arrow">→</span><span class="ans-text">1028</span></div>
+
+  <div class="question"><span class="num">5.</span> चारों वेदों में सबसे प्राचीन वेद कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">ऋग्वेद</span></div>
+
+  <div class="question"><span class="num">6.</span> ऋग्वैदिक काल में सबसे प्रमुख देवता कौन थे?<br><span class="arrow">→</span><span class="ans-text">इंद्र</span></div>
+
+  <div class="question"><span class="num">7.</span> ऋग्वैदिक काल में ‘पुरोहित’ और ‘राजा’ के बाद तीसरा प्रमुख अधिकारी कौन था?<br><span class="arrow">→</span><span class="ans-text">सेनानी</span></div>
+
+  <div class="question"><span class="num">8.</span> ऋग्वैदिक काल में सभा और समिति का मुख्य कार्य क्या था?<br><span class="arrow">→</span><span class="ans-text">राजनीतिक एवं सामाजिक निर्णय लेना</span></div>
+
+  <div class="question"><span class="num">9.</span> ऋग्वैदिक समाज की सबसे छोटी इकाई क्या थी?<br><span class="arrow">→</span><span class="ans-text">कुल (परिवार)</span></div>
+
+  <div class="question"><span class="num">10.</span> ऋग्वैदिक काल में वर्ण व्यवस्था किस रूप में थी?<br><span class="arrow">→</span><span class="ans-text">लचीली और कर्म आधारित</span></div>
+
+  <div class="question"><span class="num">11.</span> उत्तर वैदिक काल में वर्ण व्यवस्था कैसी हो गई थी?<br><span class="arrow">→</span><span class="ans-text">जन्म आधारित और कठोर</span></div>
+
+  <div class="question"><span class="num">12.</span> उत्तर वैदिक काल में सबसे प्रमुख देवता कौन बन गया?<br><span class="arrow">→</span><span class="ans-text">प्रजापति</span></div>
+
+  <div class="question"><span class="num">13.</span> उत्तर वैदिक काल में राजा की शक्ति क्यों बढ़ गई?<br><span class="arrow">→</span><span class="ans-text">यज्ञों और कर व्यवस्था के कारण</span></div>
+
+  <div class="question"><span class="num">14.</span> वैदिक काल में भूमि का मुख्य स्वामी किसे माना जाता था?<br><span class="arrow">→</span><span class="ans-text">कुल या जन</span></div>
+
+  <div class="question"><span class="num">15.</span> ऋग्वैदिक काल में प्रमुख आर्थिक गतिविधि क्या थी?<br><span class="arrow">→</span><span class="ans-text">पशुपालन</span></div>
+
+  <div class="question"><span class="num">16.</span> उत्तर वैदिक काल में प्रमुख आर्थिक गतिविधि क्या बन गई थी?<br><span class="arrow">→</span><span class="ans-text">कृषि</span></div>
+
+  <div class="question"><span class="num">17.</span> वैदिक काल में ‘गो’ शब्द का प्रयोग किस अर्थ में होता था?<br><span class="arrow">→</span><span class="ans-text">धन के रूप में</span></div>
+
+  <div class="question"><span class="num">18.</span> वैदिक काल में शिक्षा का माध्यम क्या था?<br><span class="arrow">→</span><span class="ans-text">मौखिक परंपरा</span></div>
+
+  <div class="question"><span class="num">19.</span> वैदिक काल में शिक्षा प्रणाली को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">गुरुकुल प्रणाली</span></div>
+
+  <div class="question"><span class="num">20.</span> वैदिक काल में सबसे अधिक महत्व किस यज्ञ को दिया गया?<br><span class="arrow">→</span><span class="ans-text">राजसूय यज्ञ</span></div>
+
+  <div class="question"><span class="num">21.</span> अश्वमेध यज्ञ का संबंध किससे था?<br><span class="arrow">→</span><span class="ans-text">राजा की सार्वभौमिक सत्ता से</span></div>
+
+  <div class="question"><span class="num">22.</span> वैदिक काल में स्त्रियों की स्थिति कैसी थी (ऋग्वैदिक काल)?<br><span class="arrow">→</span><span class="ans-text">सम्मानजनक</span></div>
+
+  <div class="question"><span class="num">23.</span> उत्तर वैदिक काल में स्त्रियों की स्थिति में क्या परिवर्तन आया?<br><span class="arrow">→</span><span class="ans-text">स्थिति में गिरावट</span></div>
+
+  <div class="question"><span class="num">24.</span> वैदिक काल में ‘सभा’ और ‘समिति’ किससे संबंधित थीं?<br><span class="arrow">→</span><span class="ans-text">राजनीतिक संस्थाएँ</span></div>
+
+  <div class="question"><span class="num">25.</span> वैदिक काल में प्रयुक्त प्रमुख धातु कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">ताँबा</span></div>
+
+  <div class="question"><span class="num">26.</span> उत्तर वैदिक काल में किस धातु का प्रयोग बढ़ा?<br><span class="arrow">→</span><span class="ans-text">लोहा</span></div>
+
+  <div class="question"><span class="num">27.</span> वैदिक काल में ‘राजन’ शब्द का प्रयोग किसके लिए किया जाता था?<br><span class="arrow">→</span><span class="ans-text">राजा के लिए</span></div>
+
+  <div class="question"><span class="num">28.</span> वैदिक काल में ‘बलि’ शब्द का अर्थ क्या था?<br><span class="arrow">→</span><span class="ans-text">स्वैच्छिक कर</span></div>
+
+  <div class="question"><span class="num">29.</span> उत्तर वैदिक काल में कर को क्या कहा जाने लगा?<br><span class="arrow">→</span><span class="ans-text">भाग</span></div>
+
+  <div class="question"><span class="num">30.</span> वैदिक काल का प्रमुख साहित्यिक स्रोत कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">वेद</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 5: महाजनपद काल (Mahajanapadas Period) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 5: महाजनपद काल</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> प्राचीन भारत में महाजनपद काल का समय सामान्यतः किस अवधि से संबंधित माना जाता है?<br><span class="arrow">→</span><span class="ans-text">लगभग 600 ईसा पूर्व से 321 ईसा पूर्व</span></div>
+
+  <div class="question"><span class="num">2.</span> महाजनपदों की जानकारी का प्रमुख स्रोत कौन-सा ग्रंथ है?<br><span class="arrow">→</span><span class="ans-text">अंगुत्तर निकाय</span></div>
+
+  <div class="question"><span class="num">3.</span> महाजनपदों की कुल संख्या कितनी मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">16</span></div>
+
+  <div class="question"><span class="num">4.</span> सोलह महाजनपदों में सबसे शक्तिशाली महाजनपद कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">मगध</span></div>
+
+  <div class="question"><span class="num">5.</span> मगध महाजनपद की प्रारंभिक राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">राजगृह</span></div>
+
+  <div class="question"><span class="num">6.</span> मगध की राजधानी बाद में किस नगर को बनाया गया?<br><span class="arrow">→</span><span class="ans-text">पाटलिपुत्र</span></div>
+
+  <div class="question"><span class="num">7.</span> महाजनपद काल में प्रचलित शासन व्यवस्था कैसी थी?<br><span class="arrow">→</span><span class="ans-text">राजतंत्रीय और गणतंत्रीय</span></div>
+
+  <div class="question"><span class="num">8.</span> गणराज्यों में शासन का प्रमुख कौन होता था?<br><span class="arrow">→</span><span class="ans-text">गणसभा</span></div>
+
+  <div class="question"><span class="num">9.</span> वज्जि संघ की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">वैशाली</span></div>
+
+  <div class="question"><span class="num">10.</span> किस महाजनपद की राजधानी श्रावस्ती थी?<br><span class="arrow">→</span><span class="ans-text">कोसल</span></div>
+
+  <div class="question"><span class="num">11.</span> अंग महाजनपद की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">चंपा</span></div>
+
+  <div class="question"><span class="num">12.</span> अवंती महाजनपद की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">उज्जयिनी</span></div>
+
+  <div class="question"><span class="num">13.</span> महाजनपद काल में किस धातु के सिक्कों का प्रयोग प्रारंभ हुआ?<br><span class="arrow">→</span><span class="ans-text">चाँदी</span></div>
+
+  <div class="question"><span class="num">14.</span> महाजनपद काल के पंचमार्क सिक्के किस धातु के होते थे?<br><span class="arrow">→</span><span class="ans-text">चाँदी</span></div>
+
+  <div class="question"><span class="num">15.</span> महाजनपद काल में कर का प्रमुख नाम क्या था?<br><span class="arrow">→</span><span class="ans-text">भाग</span></div>
+
+  <div class="question"><span class="num">16.</span> महाजनपद काल में स्थायी सेना रखने वाला पहला राज्य कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">मगध</span></div>
+
+  <div class="question"><span class="num">17.</span> मगध के उत्कर्ष का प्रमुख कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">भौगोलिक स्थिति और संसाधन</span></div>
+
+  <div class="question"><span class="num">18.</span> महाजनपद काल में किस धर्म का उदय हुआ?<br><span class="arrow">→</span><span class="ans-text">बौद्ध और जैन धर्म</span></div>
+
+  <div class="question"><span class="num">19.</span> बिम्बिसार किस महाजनपद का शासक था?<br><span class="arrow">→</span><span class="ans-text">मगध</span></div>
+
+  <div class="question"><span class="num">20.</span> अजातशत्रु किस शासक का उत्तराधिकारी था?<br><span class="arrow">→</span><span class="ans-text">बिम्बिसार</span></div>
+
+  <div class="question"><span class="num">21.</span> महाजनपद काल में कृषि के विकास का प्रमुख कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">लोहे के औजारों का प्रयोग</span></div>
+
+  <div class="question"><span class="num">22.</span> महाजनपद काल में नगरों के विकास को क्या कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">द्वितीय नगरीकरण</span></div>
+
+  <div class="question"><span class="num">23.</span> किस महाजनपद को बुद्ध का प्रिय राज्य माना जाता है?<br><span class="arrow">→</span><span class="ans-text">कोसल</span></div>
+
+  <div class="question"><span class="num">24.</span> महाजनपद काल में व्यापार का प्रमुख माध्यम क्या था?<br><span class="arrow">→</span><span class="ans-text">सिक्के</span></div>
+
+  <div class="question"><span class="num">25.</span> किस महाजनपद की सीमा गंगा और यमुना के बीच थी?<br><span class="arrow">→</span><span class="ans-text">वत्स</span></div>
+
+  <div class="question"><span class="num">26.</span> महाजनपद काल में प्रशासन की सबसे छोटी इकाई क्या थी?<br><span class="arrow">→</span><span class="ans-text">ग्राम</span></div>
+
+  <div class="question"><span class="num">27.</span> महाजनपद काल में प्रमुख कृषि फसल कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">धान</span></div>
+
+  <div class="question"><span class="num">28.</span> किस महाजनपद में वैशाली स्थित थी?<br><span class="arrow">→</span><span class="ans-text">वज्जि</span></div>
+
+  <div class="question"><span class="num">29.</span> महाजनपद काल में गणराज्यों का सबसे प्रसिद्ध उदाहरण कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">वज्जि संघ</span></div>
+
+  <div class="question"><span class="num">30.</span> महाजनपद काल का अंत किस वंश के उदय के साथ माना जाता है?<br><span class="arrow">→</span><span class="ans-text">मौर्य वंश</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 6: धार्मिक आंदोलन (जैन एवं बौद्ध धर्म) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 6: धार्मिक आंदोलन (जैन एवं बौद्ध धर्म)</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> प्राचीन भारत में धार्मिक आंदोलनों का उदय मुख्यतः किस काल में हुआ?<br><span class="arrow">→</span><span class="ans-text">छठी शताब्दी ईसा पूर्व</span></div>
+
+  <div class="question"><span class="num">2.</span> जैन धर्म के संस्थापक कौन माने जाते हैं?<br><span class="arrow">→</span><span class="ans-text">महावीर स्वामी</span></div>
+
+  <div class="question"><span class="num">3.</span> जैन धर्म में कुल कितने तीर्थंकर माने जाते हैं?<br><span class="arrow">→</span><span class="ans-text">24</span></div>
+
+  <div class="question"><span class="num">4.</span> जैन धर्म के प्रथम तीर्थंकर कौन थे?<br><span class="arrow">→</span><span class="ans-text">ऋषभदेव</span></div>
+
+  <div class="question"><span class="num">5.</span> जैन धर्म के अंतिम तीर्थंकर कौन थे?<br><span class="arrow">→</span><span class="ans-text">महावीर स्वामी</span></div>
+
+  <div class="question"><span class="num">6.</span> महावीर स्वामी का जन्म कहाँ हुआ था?<br><span class="arrow">→</span><span class="ans-text">कुंडग्राम (वैशाली के निकट)</span></div>
+
+  <div class="question"><span class="num">7.</span> जैन धर्म का मुख्य सिद्धांत कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">अहिंसा</span></div>
+
+  <div class="question"><span class="num">8.</span> जैन धर्म के त्रिरत्न क्या हैं?<br><span class="arrow">→</span><span class="ans-text">सम्यक ज्ञान, सम्यक दर्शन, सम्यक आचरण</span></div>
+
+  <div class="question"><span class="num">9.</span> जैन धर्म के अनुयायी किस भाषा का प्रयोग करते थे?<br><span class="arrow">→</span><span class="ans-text">प्राकृत</span></div>
+
+  <div class="question"><span class="num">10.</span> बौद्ध धर्म के संस्थापक कौन थे?<br><span class="arrow">→</span><span class="ans-text">गौतम बुद्ध</span></div>
+
+  <div class="question"><span class="num">11.</span> गौतम बुद्ध का जन्म कहाँ हुआ था?<br><span class="arrow">→</span><span class="ans-text">लुंबिनी</span></div>
+
+  <div class="question"><span class="num">12.</span> गौतम बुद्ध को ज्ञान की प्राप्ति कहाँ हुई थी?<br><span class="arrow">→</span><span class="ans-text">बोधगया</span></div>
+
+  <div class="question"><span class="num">13.</span> गौतम बुद्ध का प्रथम उपदेश कहाँ दिया गया था?<br><span class="arrow">→</span><span class="ans-text">सारनाथ</span></div>
+
+  <div class="question"><span class="num">14.</span> गौतम बुद्ध के प्रथम उपदेश को क्या कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">धर्मचक्र प्रवर्तन</span></div>
+
+  <div class="question"><span class="num">15.</span> बौद्ध धर्म के चार आर्य सत्य कौन-से हैं?<br><span class="arrow">→</span><span class="ans-text">दुःख, दुःख समुदय, दुःख निरोध, दुःख निरोध मार्ग</span></div>
+
+  <div class="question"><span class="num">16.</span> बौद्ध धर्म का अष्टांगिक मार्ग किससे संबंधित है?<br><span class="arrow">→</span><span class="ans-text">मोक्ष प्राप्ति के मार्ग से</span></div>
+
+  <div class="question"><span class="num">17.</span> बौद्ध धर्म में निर्वाण का क्या अर्थ है?<br><span class="arrow">→</span><span class="ans-text">जन्म-मरण के बंधन से मुक्ति</span></div>
+
+  <div class="question"><span class="num">18.</span> बौद्ध धर्म के ग्रंथ त्रिपिटक किस भाषा में लिखे गए हैं?<br><span class="arrow">→</span><span class="ans-text">पाली</span></div>
+
+  <div class="question"><span class="num">19.</span> त्रिपिटक के तीन भाग कौन-से हैं?<br><span class="arrow">→</span><span class="ans-text">विनय पिटक, सुत्त पिटक, अभिधम्म पिटक</span></div>
+
+  <div class="question"><span class="num">20.</span> बौद्ध धर्म में संघ का क्या अर्थ है?<br><span class="arrow">→</span><span class="ans-text">भिक्षुओं का समुदाय</span></div>
+
+  <div class="question"><span class="num">21.</span> बौद्ध धर्म का सर्वाधिक प्रचार किस शासक ने किया?<br><span class="arrow">→</span><span class="ans-text">सम्राट अशोक</span></div>
+
+  <div class="question"><span class="num">22.</span> जैन धर्म में तपस्या और कठोर व्रतों पर किसका अधिक जोर है?<br><span class="arrow">→</span><span class="ans-text">महावीर स्वामी</span></div>
+
+  <div class="question"><span class="num">23.</span> बौद्ध धर्म ने किस वर्ण व्यवस्था का विरोध किया?<br><span class="arrow">→</span><span class="ans-text">जन्म आधारित वर्ण व्यवस्था</span></div>
+
+  <div class="question"><span class="num">24.</span> जैन धर्म में मोक्ष को क्या कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">कैवल्य</span></div>
+
+  <div class="question"><span class="num">25.</span> बौद्ध धर्म के अनुसार दुःख का मूल कारण क्या है?<br><span class="arrow">→</span><span class="ans-text">तृष्णा</span></div>
+
+  <div class="question"><span class="num">26.</span> जैन धर्म के पंचमहाव्रतों में सबसे प्रमुख कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">अहिंसा</span></div>
+
+  <div class="question"><span class="num">27.</span> बौद्ध धर्म में मध्यम मार्ग का क्या अर्थ है?<br><span class="arrow">→</span><span class="ans-text">अतिवाद से बचकर संयमित जीवन</span></div>
+
+  <div class="question"><span class="num">28.</span> जैन धर्म के दो प्रमुख संप्रदाय कौन-से हैं?<br><span class="arrow">→</span><span class="ans-text">श्वेतांबर और दिगंबर</span></div>
+
+  <div class="question"><span class="num">29.</span> बौद्ध धर्म का प्रसार भारत के बाहर किन क्षेत्रों में हुआ?<br><span class="arrow">→</span><span class="ans-text">श्रीलंका, चीन, जापान, दक्षिण-पूर्व एशिया</span></div>
+
+  <div class="question"><span class="num">30.</span> प्राचीन भारत में धार्मिक आंदोलनों का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">कर्मकांड का विरोध और नैतिक जीवन का प्रचार</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 7: मौर्य साम्राज्य (Mauryan Empire) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 7: मौर्य साम्राज्य</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> मौर्य साम्राज्य की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">चंद्रगुप्त मौर्य</span></div>
+
+  <div class="question"><span class="num">2.</span> मौर्य साम्राज्य की स्थापना लगभग किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">321 ईसा पूर्व</span></div>
+
+  <div class="question"><span class="num">3.</span> चंद्रगुप्त मौर्य के गुरु और प्रधानमंत्री कौन थे?<br><span class="arrow">→</span><span class="ans-text">चाणक्य (कौटिल्य)</span></div>
+
+  <div class="question"><span class="num">4.</span> मौर्य साम्राज्य की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">पाटलिपुत्र</span></div>
+
+  <div class="question"><span class="num">5.</span> मौर्य साम्राज्य का सबसे बड़ा शासक कौन माना जाता है?<br><span class="arrow">→</span><span class="ans-text">सम्राट अशोक</span></div>
+
+  <div class="question"><span class="num">6.</span> चंद्रगुप्त मौर्य ने किस यूनानी शासक को पराजित किया था?<br><span class="arrow">→</span><span class="ans-text">सेल्यूकस निकेटर</span></div>
+
+  <div class="question"><span class="num">7.</span> सेल्यूकस निकेटर के राजदूत के रूप में भारत आने वाला यूनानी यात्री कौन था?<br><span class="arrow">→</span><span class="ans-text">मेगास्थनीज</span></div>
+
+  <div class="question"><span class="num">8.</span> मेगास्थनीज ने भारत पर किस ग्रंथ की रचना की थी?<br><span class="arrow">→</span><span class="ans-text">इंडिका</span></div>
+
+  <div class="question"><span class="num">9.</span> बिंदुसार किस शासक का पुत्र था?<br><span class="arrow">→</span><span class="ans-text">चंद्रगुप्त मौर्य</span></div>
+
+  <div class="question"><span class="num">10.</span> बिंदुसार को यूनानी लेखकों ने किस नाम से संबोधित किया है?<br><span class="arrow">→</span><span class="ans-text">अमित्रोकेट्स</span></div>
+
+  <div class="question"><span class="num">11.</span> अशोक का राज्याभिषेक किस वर्ष हुआ था?<br><span class="arrow">→</span><span class="ans-text">269 ईसा पूर्व</span></div>
+
+  <div class="question"><span class="num">12.</span> अशोक के जीवन की सबसे महत्वपूर्ण घटना कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">कलिंग युद्ध</span></div>
+
+  <div class="question"><span class="num">13.</span> कलिंग युद्ध किस वर्ष लड़ा गया था?<br><span class="arrow">→</span><span class="ans-text">261 ईसा पूर्व</span></div>
+
+  <div class="question"><span class="num">14.</span> कलिंग युद्ध के बाद अशोक ने किस धर्म को अपनाया?<br><span class="arrow">→</span><span class="ans-text">बौद्ध धर्म</span></div>
+
+  <div class="question"><span class="num">15.</span> अशोक के अभिलेखों में किस नीति का उल्लेख मिलता है?<br><span class="arrow">→</span><span class="ans-text">धम्म नीति</span></div>
+
+  <div class="question"><span class="num">16.</span> अशोक के शिलालेख मुख्यतः किस भाषा में हैं?<br><span class="arrow">→</span><span class="ans-text">प्राकृत</span></div>
+
+  <div class="question"><span class="num">17.</span> अशोक के अधिकांश अभिलेख किस लिपि में उत्कीर्ण हैं?<br><span class="arrow">→</span><span class="ans-text">ब्राह्मी</span></div>
+
+  <div class="question"><span class="num">18.</span> मौर्य साम्राज्य के प्रशासन का प्रमुख स्रोत कौन-सा ग्रंथ है?<br><span class="arrow">→</span><span class="ans-text">अर्थशास्त्र</span></div>
+
+  <div class="question"><span class="num">19.</span> अर्थशास्त्र के लेखक कौन थे?<br><span class="arrow">→</span><span class="ans-text">कौटिल्य</span></div>
+
+  <div class="question"><span class="num">20.</span> मौर्य प्रशासन में प्रांतों को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">जनपद</span></div>
+
+  <div class="question"><span class="num">21.</span> मौर्य साम्राज्य में सबसे बड़ा अधिकारी कौन होता था?<br><span class="arrow">→</span><span class="ans-text">सम्राट</span></div>
+
+  <div class="question"><span class="num">22.</span> मौर्य काल में भूमि कर को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">भाग</span></div>
+
+  <div class="question"><span class="num">23.</span> मौर्य काल में जासूसी व्यवस्था को किस नाम से जाना जाता था?<br><span class="arrow">→</span><span class="ans-text">गुप्तचर व्यवस्था</span></div>
+
+  <div class="question"><span class="num">24.</span> अशोक के स्तंभ लेखों का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">धम्म का प्रचार</span></div>
+
+  <div class="question"><span class="num">25.</span> मौर्य काल में सैनिकों को वेतन किस रूप में दिया जाता था?<br><span class="arrow">→</span><span class="ans-text">नकद में</span></div>
+
+  <div class="question"><span class="num">26.</span> मौर्य काल में नगर प्रशासन का प्रमुख अधिकारी कौन था?<br><span class="arrow">→</span><span class="ans-text">नगराध्यक्ष</span></div>
+
+  <div class="question"><span class="num">27.</span> मौर्य काल में कृषि भूमि का स्वामी किसे माना जाता था?<br><span class="arrow">→</span><span class="ans-text">राज्य</span></div>
+
+  <div class="question"><span class="num">28.</span> मौर्य साम्राज्य का पतन किस शासक के बाद प्रारंभ हुआ?<br><span class="arrow">→</span><span class="ans-text">अशोक</span></div>
+
+  <div class="question"><span class="num">29.</span> अंतिम मौर्य शासक कौन था?<br><span class="arrow">→</span><span class="ans-text">बृहद्रथ</span></div>
+
+  <div class="question"><span class="num">30.</span> मौर्य वंश का अंत किसने किया था?<br><span class="arrow">→</span><span class="ans-text">पुष्यमित्र शुंग</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 8: गुप्त साम्राज्य (Gupta Empire) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 8: गुप्त साम्राज्य</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> गुप्त साम्राज्य की स्थापना किस शासक ने की थी?<br><span class="arrow">→</span><span class="ans-text">श्रीगुप्त</span></div>
+
+  <div class="question"><span class="num">2.</span> गुप्त वंश का वास्तविक संस्थापक किसे माना जाता है?<br><span class="arrow">→</span><span class="ans-text">चंद्रगुप्त प्रथम</span></div>
+
+  <div class="question"><span class="num">3.</span> चंद्रगुप्त प्रथम ने किस उपाधि को धारण किया था?<br><span class="arrow">→</span><span class="ans-text">महाराजाधिराज</span></div>
+
+  <div class="question"><span class="num">4.</span> गुप्त साम्राज्य की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">पाटलिपुत्र</span></div>
+
+  <div class="question"><span class="num">5.</span> समुद्रगुप्त को भारत का नेपोलियन किस इतिहासकार ने कहा था?<br><span class="arrow">→</span><span class="ans-text">वी. ए. स्मिथ</span></div>
+
+  <div class="question"><span class="num">6.</span> समुद्रगुप्त की विजयों का वर्णन किस अभिलेख में मिलता है?<br><span class="arrow">→</span><span class="ans-text">प्रयाग प्रशस्ति</span></div>
+
+  <div class="question"><span class="num">7.</span> प्रयाग प्रशस्ति के लेखक कौन थे?<br><span class="arrow">→</span><span class="ans-text">हरिषेण</span></div>
+
+  <div class="question"><span class="num">8.</span> समुद्रगुप्त किस कला में निपुण था?<br><span class="arrow">→</span><span class="ans-text">संगीत</span></div>
+
+  <div class="question"><span class="num">9.</span> चंद्रगुप्त द्वितीय को किस उपनाम से जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">विक्रमादित्य</span></div>
+
+  <div class="question"><span class="num">10.</span> चंद्रगुप्त द्वितीय ने किस शक शासक को पराजित किया था?<br><span class="arrow">→</span><span class="ans-text">रुद्रसिंह तृतीय</span></div>
+
+  <div class="question"><span class="num">11.</span> गुप्त काल को भारतीय इतिहास का स्वर्ण युग क्यों कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">कला, विज्ञान और साहित्य के उत्कर्ष के कारण</span></div>
+
+  <div class="question"><span class="num">12.</span> गुप्त काल में किस भाषा का सर्वाधिक विकास हुआ?<br><span class="arrow">→</span><span class="ans-text">संस्कृत</span></div>
+
+  <div class="question"><span class="num">13.</span> गुप्त काल के प्रसिद्ध नाटककार कौन थे?<br><span class="arrow">→</span><span class="ans-text">कालिदास</span></div>
+
+  <div class="question"><span class="num">14.</span> ‘अभिज्ञान शाकुंतलम्’ के लेखक कौन हैं?<br><span class="arrow">→</span><span class="ans-text">कालिदास</span></div>
+
+  <div class="question"><span class="num">15.</span> गुप्त काल में आर्यभट्ट किस क्षेत्र से संबंधित थे?<br><span class="arrow">→</span><span class="ans-text">गणित और खगोल विज्ञान</span></div>
+
+  <div class="question"><span class="num">16.</span> शून्य (0) की खोज किस काल से संबंधित मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">गुप्त काल</span></div>
+
+  <div class="question"><span class="num">17.</span> गुप्त काल में प्रसिद्ध चीनी यात्री कौन भारत आया था?<br><span class="arrow">→</span><span class="ans-text">फाह्यान</span></div>
+
+  <div class="question"><span class="num">18.</span> फाह्यान किस शासक के काल में भारत आया था?<br><span class="arrow">→</span><span class="ans-text">चंद्रगुप्त द्वितीय</span></div>
+
+  <div class="question"><span class="num">19.</span> गुप्त काल में भूमि दान अभिलेख किस पर लिखे जाते थे?<br><span class="arrow">→</span><span class="ans-text">ताम्रपत्रों पर</span></div>
+
+  <div class="question"><span class="num">20.</span> गुप्त प्रशासन में प्रांतों को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">भुक्ति</span></div>
+
+  <div class="question"><span class="num">21.</span> भुक्ति का प्रमुख अधिकारी कौन होता था?<br><span class="arrow">→</span><span class="ans-text">उपरिक</span></div>
+
+  <div class="question"><span class="num">22.</span> गुप्त काल में ग्राम का प्रमुख कौन होता था?<br><span class="arrow">→</span><span class="ans-text">ग्रामिक</span></div>
+
+  <div class="question"><span class="num">23.</span> गुप्त काल में कर प्रणाली कैसी थी?<br><span class="arrow">→</span><span class="ans-text">सुव्यवस्थित</span></div>
+
+  <div class="question"><span class="num">24.</span> गुप्त काल में किस धातु के सिक्के प्रसिद्ध थे?<br><span class="arrow">→</span><span class="ans-text">सोने के</span></div>
+
+  <div class="question"><span class="num">25.</span> गुप्त काल के स्वर्ण सिक्कों को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">दीनार</span></div>
+
+  <div class="question"><span class="num">26.</span> गुप्त साम्राज्य के पतन का प्रमुख कारण क्या माना जाता है?<br><span class="arrow">→</span><span class="ans-text">हूण आक्रमण</span></div>
+
+  <div class="question"><span class="num">27.</span> हूण आक्रमणों का सामना किस गुप्त शासक ने किया था?<br><span class="arrow">→</span><span class="ans-text">स्कंदगुप्त</span></div>
+
+  <div class="question"><span class="num">28.</span> गुप्त काल में मंदिर स्थापत्य की कौन-सी शैली विकसित हुई?<br><span class="arrow">→</span><span class="ans-text">नागर शैली</span></div>
+
+  <div class="question"><span class="num">29.</span> गुप्त काल में विश्वविद्यालय के रूप में कौन-सा केंद्र प्रसिद्ध था?<br><span class="arrow">→</span><span class="ans-text">नालंदा</span></div>
+
+  <div class="question"><span class="num">30.</span> गुप्त साम्राज्य का अंतिम महत्वपूर्ण शासक कौन था?<br><span class="arrow">→</span><span class="ans-text">स्कंदगुप्त</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 9: हर्षवर्धन एवं दक्षिण भारत के राज्य -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 9: हर्षवर्धन एवं दक्षिण भारत के राज्य</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> हर्षवर्धन किस वंश का शासक था?<br><span class="arrow">→</span><span class="ans-text">पुष्यभूति (वर्धन) वंश</span></div>
+
+  <div class="question"><span class="num">2.</span> हर्षवर्धन का शासनकाल लगभग किस अवधि से संबंधित है?<br><span class="arrow">→</span><span class="ans-text">606 ईस्वी से 647 ईस्वी</span></div>
+
+  <div class="question"><span class="num">3.</span> हर्षवर्धन की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">कन्नौज</span></div>
+
+  <div class="question"><span class="num">4.</span> हर्षवर्धन का दरबारी कवि कौन था?<br><span class="arrow">→</span><span class="ans-text">बाणभट्ट</span></div>
+
+  <div class="question"><span class="num">5.</span> बाणभट्ट द्वारा रचित हर्षवर्धन की जीवनी का नाम क्या है?<br><span class="arrow">→</span><span class="ans-text">हर्षचरित</span></div>
+
+  <div class="question"><span class="num">6.</span> हर्षवर्धन स्वयं किस धर्म का अनुयायी था?<br><span class="arrow">→</span><span class="ans-text">बौद्ध धर्म</span></div>
+
+  <div class="question"><span class="num">7.</span> हर्षवर्धन के शासनकाल में भारत आने वाला चीनी यात्री कौन था?<br><span class="arrow">→</span><span class="ans-text">ह्वेनसांग</span></div>
+
+  <div class="question"><span class="num">8.</span> ह्वेनसांग ने हर्षवर्धन के शासन का वर्णन किस ग्रंथ में किया है?<br><span class="arrow">→</span><span class="ans-text">सी-यू-की</span></div>
+
+  <div class="question"><span class="num">9.</span> हर्षवर्धन ने किस दक्षिण भारतीय शासक से पराजय पाई थी?<br><span class="arrow">→</span><span class="ans-text">पुलकेशिन द्वितीय</span></div>
+
+  <div class="question"><span class="num">10.</span> पुलकेशिन द्वितीय किस वंश का शासक था?<br><span class="arrow">→</span><span class="ans-text">चालुक्य वंश</span></div>
+
+  <div class="question"><span class="num">11.</span> पुलकेशिन द्वितीय की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">वातापी (बादामी)</span></div>
+
+  <div class="question"><span class="num">12.</span> हर्षवर्धन द्वारा आयोजित विशाल धार्मिक सभा को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">प्रयाग सभा</span></div>
+
+  <div class="question"><span class="num">13.</span> हर्षवर्धन ने कितने वर्षों में एक बार प्रयाग सभा का आयोजन किया?<br><span class="arrow">→</span><span class="ans-text">5 वर्ष</span></div>
+
+  <div class="question"><span class="num">14.</span> हर्षवर्धन द्वारा लिखे गए नाटक कौन-से हैं?<br><span class="arrow">→</span><span class="ans-text">नागानंद, रत्नावली, प्रियदर्शिका</span></div>
+
+  <div class="question"><span class="num">15.</span> हर्षवर्धन के बाद उत्तर भारत में किसका प्रभुत्व स्थापित हुआ?<br><span class="arrow">→</span><span class="ans-text">राजपूतों का</span></div>
+
+  <div class="question"><span class="num">16.</span> दक्षिण भारत में चोल, चेर और पांड्य किस नाम से जाने जाते हैं?<br><span class="arrow">→</span><span class="ans-text">संगम युग के राज्य</span></div>
+
+  <div class="question"><span class="num">17.</span> संगम साहित्य किस भाषा में रचा गया है?<br><span class="arrow">→</span><span class="ans-text">तमिल</span></div>
+
+  <div class="question"><span class="num">18.</span> संगम साहित्य दक्षिण भारत के किस काल का स्रोत है?<br><span class="arrow">→</span><span class="ans-text">प्राचीन काल</span></div>
+
+  <div class="question"><span class="num">19.</span> चोल वंश का प्रमुख शासक कौन माना जाता है?<br><span class="arrow">→</span><span class="ans-text">राजराजा चोल</span></div>
+
+  <div class="question"><span class="num">20.</span> राजराजा चोल द्वारा निर्मित प्रसिद्ध मंदिर कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">बृहदेश्वर मंदिर</span></div>
+
+  <div class="question"><span class="num">21.</span> चोल प्रशासन की सबसे छोटी इकाई क्या थी?<br><span class="arrow">→</span><span class="ans-text">ग्राम</span></div>
+
+  <div class="question"><span class="num">22.</span> चोल काल में स्थानीय स्वशासन का सर्वश्रेष्ठ उदाहरण क्या है?<br><span class="arrow">→</span><span class="ans-text">सभा और उर</span></div>
+
+  <div class="question"><span class="num">23.</span> चोल साम्राज्य की नौसेना किसके लिए प्रसिद्ध थी?<br><span class="arrow">→</span><span class="ans-text">समुद्री शक्ति और व्यापार</span></div>
+
+  <div class="question"><span class="num">24.</span> पांड्य वंश की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">मदुरै</span></div>
+
+  <div class="question"><span class="num">25.</span> चेर वंश की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">वांजी</span></div>
+
+  <div class="question"><span class="num">26.</span> दक्षिण भारत में मंदिर स्थापत्य की प्रमुख शैली कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">द्रविड़ शैली</span></div>
+
+  <div class="question"><span class="num">27.</span> द्रविड़ शैली के मंदिरों की प्रमुख विशेषता क्या है?<br><span class="arrow">→</span><span class="ans-text">गोपुरम</span></div>
+
+  <div class="question"><span class="num">28.</span> चोल काल में भूमि कर को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">कदमाई</span></div>
+
+  <div class="question"><span class="num">29.</span> दक्षिण भारत में सर्वाधिक शक्तिशाली साम्राज्य कौन-सा माना जाता है?<br><span class="arrow">→</span><span class="ans-text">चोल साम्राज्य</span></div>
+
+  <div class="question"><span class="num">30.</span> हर्षवर्धन और दक्षिण भारतीय राज्यों का ऐतिहासिक महत्व किस कारण से है?<br><span class="arrow">→</span><span class="ans-text">प्रशासन, संस्कृति और साहित्य के विकास के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 10: प्रारंभिक मध्यकाल (Early Medieval Period of India) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 10: प्रारंभिक मध्यकाल</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारतीय इतिहास में प्रारंभिक मध्यकाल सामान्यतः किस अवधि को कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">600 ईस्वी से 1200 ईस्वी</span></div>
+
+  <div class="question"><span class="num">2.</span> प्रारंभिक मध्यकाल की जानकारी का प्रमुख स्रोत कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">अभिलेख और साहित्य</span></div>
+
+  <div class="question"><span class="num">3.</span> प्रारंभिक मध्यकाल में केंद्रीय सत्ता के कमजोर होने का मुख्य परिणाम क्या हुआ?<br><span class="arrow">→</span><span class="ans-text">क्षेत्रीय राज्यों का उदय</span></div>
+
+  <div class="question"><span class="num">4.</span> प्रारंभिक मध्यकाल में उत्तर भारत में किस प्रकार के राज्यों का विकास हुआ?<br><span class="arrow">→</span><span class="ans-text">राजपूत राज्य</span></div>
+
+  <div class="question"><span class="num">5.</span> प्रतिहार वंश की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">कन्नौज</span></div>
+
+  <div class="question"><span class="num">6.</span> राष्ट्रकूट वंश की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">मान्यखेट</span></div>
+
+  <div class="question"><span class="num">7.</span> पाल वंश का शासन मुख्यतः किस क्षेत्र में था?<br><span class="arrow">→</span><span class="ans-text">बंगाल और बिहार</span></div>
+
+  <div class="question"><span class="num">8.</span> पाल वंश का संस्थापक कौन था?<br><span class="arrow">→</span><span class="ans-text">गोपाल</span></div>
+
+  <div class="question"><span class="num">9.</span> प्रतिहार, पाल और राष्ट्रकूट के संघर्ष को किस नाम से जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">त्रिपक्षीय संघर्ष</span></div>
+
+  <div class="question"><span class="num">10.</span> त्रिपक्षीय संघर्ष का मुख्य कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">कन्नौज पर नियंत्रण</span></div>
+
+  <div class="question"><span class="num">11.</span> राष्ट्रकूट वंश का सबसे शक्तिशाली शासक कौन था?<br><span class="arrow">→</span><span class="ans-text">अमोघवर्ष प्रथम</span></div>
+
+  <div class="question"><span class="num">12.</span> प्रतिहार वंश का सबसे प्रसिद्ध शासक कौन माना जाता है?<br><span class="arrow">→</span><span class="ans-text">मिहिर भोज</span></div>
+
+  <div class="question"><span class="num">13.</span> प्रारंभिक मध्यकाल में भूमि अनुदान व्यवस्था को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">सामंत प्रथा</span></div>
+
+  <div class="question"><span class="num">14.</span> सामंत प्रथा का मुख्य प्रभाव क्या पड़ा?<br><span class="arrow">→</span><span class="ans-text">केंद्रीय सत्ता कमजोर हुई</span></div>
+
+  <div class="question"><span class="num">15.</span> प्रारंभिक मध्यकाल में किस धर्म का विशेष प्रसार हुआ?<br><span class="arrow">→</span><span class="ans-text">हिंदू धर्म (भक्ति आंदोलन)</span></div>
+
+  <div class="question"><span class="num">16.</span> भक्ति आंदोलन के प्रमुख संत कौन थे?<br><span class="arrow">→</span><span class="ans-text">शंकराचार्य</span></div>
+
+  <div class="question"><span class="num">17.</span> शंकराचार्य ने किस दर्शन का प्रतिपादन किया?<br><span class="arrow">→</span><span class="ans-text">अद्वैत वेदांत</span></div>
+
+  <div class="question"><span class="num">18.</span> प्रारंभिक मध्यकाल में मंदिरों का निर्माण किस उद्देश्य से बढ़ा?<br><span class="arrow">→</span><span class="ans-text">धार्मिक और राजनीतिक प्रतिष्ठा</span></div>
+
+  <div class="question"><span class="num">19.</span> प्रारंभिक मध्यकाल में व्यापार की स्थिति कैसी थी?<br><span class="arrow">→</span><span class="ans-text">नगरों का पतन और व्यापार में गिरावट</span></div>
+
+  <div class="question"><span class="num">20.</span> प्रारंभिक मध्यकाल में किस प्रकार की अर्थव्यवस्था विकसित हुई?<br><span class="arrow">→</span><span class="ans-text">ग्रामीण और सामंती अर्थव्यवस्था</span></div>
+
+  <div class="question"><span class="num">21.</span> प्रारंभिक मध्यकाल में दक्षिण भारत में प्रमुख शक्तियाँ कौन-सी थीं?<br><span class="arrow">→</span><span class="ans-text">चालुक्य और पल्लव</span></div>
+
+  <div class="question"><span class="num">22.</span> पल्लव वंश की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">कांची</span></div>
+
+  <div class="question"><span class="num">23.</span> चालुक्य वंश की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">बादामी</span></div>
+
+  <div class="question"><span class="num">24.</span> प्रारंभिक मध्यकाल में प्रमुख प्रशासनिक इकाई क्या थी?<br><span class="arrow">→</span><span class="ans-text">सामंत क्षेत्र</span></div>
+
+  <div class="question"><span class="num">25.</span> प्रारंभिक मध्यकाल में साहित्य का प्रमुख माध्यम कौन-सी भाषा थी?<br><span class="arrow">→</span><span class="ans-text">संस्कृत</span></div>
+
+  <div class="question"><span class="num">26.</span> प्रारंभिक मध्यकाल में क्षेत्रीय भाषाओं के विकास का प्रमुख कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">स्थानीय शासकों का संरक्षण</span></div>
+
+  <div class="question"><span class="num">27.</span> प्रारंभिक मध्यकाल में किस प्रकार के मंदिर अधिक बने?<br><span class="arrow">→</span><span class="ans-text">भूमि अनुदान वाले मंदिर</span></div>
+
+  <div class="question"><span class="num">28.</span> प्रारंभिक मध्यकाल में कर व्यवस्था का स्वरूप कैसा था?<br><span class="arrow">→</span><span class="ans-text">अव्यवस्थित और स्थानीय</span></div>
+
+  <div class="question"><span class="num">29.</span> प्रारंभिक मध्यकाल के अंत का संकेत किस घटना से माना जाता है?<br><span class="arrow">→</span><span class="ans-text">तुर्क आक्रमणों की शुरुआत</span></div>
+
+  <div class="question"><span class="num">30.</span> प्रारंभिक मध्यकाल भारतीय इतिहास में क्यों महत्वपूर्ण है?<br><span class="arrow">→</span><span class="ans-text">क्षेत्रीय संस्कृति और सामंत व्यवस्था के विकास के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 11: दिल्ली सल्तनत (Delhi Sultanate) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 11: दिल्ली सल्तनत</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत में दिल्ली सल्तनत की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">कुतुबुद्दीन ऐबक</span></div>
+
+  <div class="question"><span class="num">2.</span> दिल्ली सल्तनत की स्थापना किस वर्ष मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">1206 ईस्वी</span></div>
+
+  <div class="question"><span class="num">3.</span> दिल्ली सल्तनत का पहला वंश कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">गुलाम वंश</span></div>
+
+  <div class="question"><span class="num">4.</span> गुलाम वंश का सबसे शक्तिशाली शासक कौन था?<br><span class="arrow">→</span><span class="ans-text">इल्तुतमिश</span></div>
+
+  <div class="question"><span class="num">5.</span> दिल्ली सल्तनत की पहली महिला शासक कौन थी?<br><span class="arrow">→</span><span class="ans-text">रज़िया सुल्तान</span></div>
+
+  <div class="question"><span class="num">6.</span> कुतुबुद्दीन ऐबक ने किस प्रसिद्ध मस्जिद का निर्माण कराया था?<br><span class="arrow">→</span><span class="ans-text">कुव्वत-उल-इस्लाम मस्जिद</span></div>
+
+  <div class="question"><span class="num">7.</span> कुतुब मीनार का निर्माण किसने प्रारंभ कराया था?<br><span class="arrow">→</span><span class="ans-text">कुतुबुद्दीन ऐबक</span></div>
+
+  <div class="question"><span class="num">8.</span> कुतुब मीनार का निर्माण किसने पूर्ण कराया था?<br><span class="arrow">→</span><span class="ans-text">इल्तुतमिश</span></div>
+
+  <div class="question"><span class="num">9.</span> इल्तुतमिश ने मुद्रा सुधार के अंतर्गत कौन-सी मुद्रा जारी की थी?<br><span class="arrow">→</span><span class="ans-text">टंका और जीतल</span></div>
+
+  <div class="question"><span class="num">10.</span> इल्तुतमिश द्वारा स्थापित चालीसा क्या थी?<br><span class="arrow">→</span><span class="ans-text">तुर्क अमीरों का समूह</span></div>
+
+  <div class="question"><span class="num">11.</span> दिल्ली सल्तनत का कौन-सा शासक ‘ब्लडी सुल्तान’ कहलाता है?<br><span class="arrow">→</span><span class="ans-text">अलाउद्दीन खिलजी</span></div>
+
+  <div class="question"><span class="num">12.</span> अलाउद्दीन खिलजी ने बाजार नियंत्रण व्यवस्था क्यों लागू की थी?<br><span class="arrow">→</span><span class="ans-text">सेना को सस्ते सामान उपलब्ध कराने हेतु</span></div>
+
+  <div class="question"><span class="num">13.</span> अलाउद्दीन खिलजी का प्रधानमंत्री कौन था?<br><span class="arrow">→</span><span class="ans-text">मलिक काफूर</span></div>
+
+  <div class="question"><span class="num">14.</span> अलाउद्दीन खिलजी के शासनकाल में भूमि कर की दर कितनी थी?<br><span class="arrow">→</span><span class="ans-text">उपज का आधा भाग</span></div>
+
+  <div class="question"><span class="num">15.</span> तुगलक वंश का संस्थापक कौन था?<br><span class="arrow">→</span><span class="ans-text">गयासुद्दीन तुगलक</span></div>
+
+  <div class="question"><span class="num">16.</span> दिल्ली सल्तनत का सबसे विद्वान शासक कौन माना जाता है?<br><span class="arrow">→</span><span class="ans-text">मुहम्मद बिन तुगलक</span></div>
+
+  <div class="question"><span class="num">17.</span> मुहम्मद बिन तुगलक ने राजधानी दिल्ली से कहाँ स्थानांतरित की थी?<br><span class="arrow">→</span><span class="ans-text">दौलताबाद</span></div>
+
+  <div class="question"><span class="num">18.</span> मुहम्मद बिन तुगलक ने किस धातु की सांकेतिक मुद्रा चलाई थी?<br><span class="arrow">→</span><span class="ans-text">ताँबे की</span></div>
+
+  <div class="question"><span class="num">19.</span> फिरोजशाह तुगलक का प्रमुख योगदान क्या था?<br><span class="arrow">→</span><span class="ans-text">नहरों और सार्वजनिक कार्यों का निर्माण</span></div>
+
+  <div class="question"><span class="num">20.</span> फिरोजशाह तुगलक ने कितने नगर बसाए थे?<br><span class="arrow">→</span><span class="ans-text">300</span></div>
+
+  <div class="question"><span class="num">21.</span> दिल्ली सल्तनत का अंतिम वंश कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">लोदी वंश</span></div>
+
+  <div class="question"><span class="num">22.</span> लोदी वंश का संस्थापक कौन था?<br><span class="arrow">→</span><span class="ans-text">बहलोल लोदी</span></div>
+
+  <div class="question"><span class="num">23.</span> दिल्ली सल्तनत का अंतिम सुल्तान कौन था?<br><span class="arrow">→</span><span class="ans-text">इब्राहिम लोदी</span></div>
+
+  <div class="question"><span class="num">24.</span> इब्राहिम लोदी को किस युद्ध में पराजित किया गया था?<br><span class="arrow">→</span><span class="ans-text">पानीपत का प्रथम युद्ध</span></div>
+
+  <div class="question"><span class="num">25.</span> पानीपत का प्रथम युद्ध किस वर्ष लड़ा गया था?<br><span class="arrow">→</span><span class="ans-text">1526 ईस्वी</span></div>
+
+  <div class="question"><span class="num">26.</span> दिल्ली सल्तनत के पतन का प्रमुख कारण क्या माना जाता है?<br><span class="arrow">→</span><span class="ans-text">कमजोर शासक और आंतरिक विद्रोह</span></div>
+
+  <div class="question"><span class="num">27.</span> दिल्ली सल्तनत काल में भूमि कर को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">खराज</span></div>
+
+  <div class="question"><span class="num">28.</span> दिल्ली सल्तनत काल में न्याय का सर्वोच्च अधिकारी कौन होता था?<br><span class="arrow">→</span><span class="ans-text">सुल्तान</span></div>
+
+  <div class="question"><span class="num">29.</span> दिल्ली सल्तनत काल में ‘इक्ता’ व्यवस्था किससे संबंधित थी?<br><span class="arrow">→</span><span class="ans-text">राजस्व और सैनिक व्यवस्था से</span></div>
+
+  <div class="question"><span class="num">30.</span> दिल्ली सल्तनत का ऐतिहासिक महत्व किस कारण से है?<br><span class="arrow">→</span><span class="ans-text">केंद्रीय शासन और प्रशासनिक प्रणाली के विकास के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 12: मुगल साम्राज्य (Mughal Empire) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 12: मुगल साम्राज्य</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत में मुगल साम्राज्य की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">बाबर</span></div>
+
+  <div class="question"><span class="num">2.</span> मुगल साम्राज्य की स्थापना किस युद्ध के बाद हुई थी?<br><span class="arrow">→</span><span class="ans-text">पानीपत का प्रथम युद्ध</span></div>
+
+  <div class="question"><span class="num">3.</span> पानीपत का प्रथम युद्ध किस वर्ष लड़ा गया था?<br><span class="arrow">→</span><span class="ans-text">1526 ईस्वी</span></div>
+
+  <div class="question"><span class="num">4.</span> बाबर ने पानीपत के युद्ध में किस सुल्तान को पराजित किया था?<br><span class="arrow">→</span><span class="ans-text">इब्राहिम लोदी</span></div>
+
+  <div class="question"><span class="num">5.</span> बाबर की आत्मकथा का नाम क्या है?<br><span class="arrow">→</span><span class="ans-text">तुजुक-ए-बाबरी (बाबरनामा)</span></div>
+
+  <div class="question"><span class="num">6.</span> बाबर के बाद मुगल साम्राज्य का शासक कौन बना?<br><span class="arrow">→</span><span class="ans-text">हुमायूँ</span></div>
+
+  <div class="question"><span class="num">7.</span> हुमायूँ को किस अफगान शासक ने पराजित किया था?<br><span class="arrow">→</span><span class="ans-text">शेरशाह सूरी</span></div>
+
+  <div class="question"><span class="num">8.</span> शेरशाह सूरी ने कौन-सा वंश स्थापित किया था?<br><span class="arrow">→</span><span class="ans-text">सूर वंश</span></div>
+
+  <div class="question"><span class="num">9.</span> शेरशाह सूरी का प्रमुख प्रशासनिक योगदान क्या था?<br><span class="arrow">→</span><span class="ans-text">भूमि राजस्व व्यवस्था</span></div>
+
+  <div class="question"><span class="num">10.</span> शेरशाह सूरी द्वारा जारी की गई चाँदी की मुद्रा क्या कहलाती थी?<br><span class="arrow">→</span><span class="ans-text">रुपया</span></div>
+
+  <div class="question"><span class="num">11.</span> मुगल साम्राज्य का वास्तविक संस्थापक किसे माना जाता है?<br><span class="arrow">→</span><span class="ans-text">अकबर</span></div>
+
+  <div class="question"><span class="num">12.</span> अकबर का राज्याभिषेक किस वर्ष हुआ था?<br><span class="arrow">→</span><span class="ans-text">1556 ईस्वी</span></div>
+
+  <div class="question"><span class="num">13.</span> अकबर का संरक्षक और गुरु कौन था?<br><span class="arrow">→</span><span class="ans-text">बैरम खाँ</span></div>
+
+  <div class="question"><span class="num">14.</span> अकबर द्वारा चलायी गई धार्मिक नीति को क्या कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">सुलह-ए-कुल</span></div>
+
+  <div class="question"><span class="num">15.</span> अकबर ने जज़िया कर को किस वर्ष समाप्त किया था?<br><span class="arrow">→</span><span class="ans-text">1564 ईस्वी</span></div>
+
+  <div class="question"><span class="num">16.</span> अकबर ने इबादतखाना की स्थापना कहाँ की थी?<br><span class="arrow">→</span><span class="ans-text">फतेहपुर सीकरी</span></div>
+
+  <div class="question"><span class="num">17.</span> अकबर द्वारा प्रवर्तित नए धर्म का नाम क्या था?<br><span class="arrow">→</span><span class="ans-text">दीन-ए-इलाही</span></div>
+
+  <div class="question"><span class="num">18.</span> अकबर के दरबार के नवरत्नों में से एक प्रसिद्ध इतिहासकार कौन था?<br><span class="arrow">→</span><span class="ans-text">अबुल फ़ज़ल</span></div>
+
+  <div class="question"><span class="num">19.</span> अबुल फ़ज़ल द्वारा रचित अकबरनामा किस विषय से संबंधित है?<br><span class="arrow">→</span><span class="ans-text">अकबर का शासन और इतिहास</span></div>
+
+  <div class="question"><span class="num">20.</span> अकबर द्वारा प्रारंभ की गई प्रशासनिक व्यवस्था क्या कहलाती थी?<br><span class="arrow">→</span><span class="ans-text">मनसबदारी प्रथा</span></div>
+
+  <div class="question"><span class="num">21.</span> जहाँगीर का वास्तविक नाम क्या था?<br><span class="arrow">→</span><span class="ans-text">सलीम</span></div>
+
+  <div class="question"><span class="num">22.</span> जहाँगीर के शासनकाल में प्रसिद्ध न्याय की घंटी कहाँ लगी थी?<br><span class="arrow">→</span><span class="ans-text">आगरा किला</span></div>
+
+  <div class="question"><span class="num">23.</span> जहाँगीर की आत्मकथा का नाम क्या है?<br><span class="arrow">→</span><span class="ans-text">तुजुक-ए-जहाँगीरी</span></div>
+
+  <div class="question"><span class="num">24.</span> शाहजहाँ किस स्थापत्य कृति के लिए प्रसिद्ध है?<br><span class="arrow">→</span><span class="ans-text">ताजमहल</span></div>
+
+  <div class="question"><span class="num">25.</span> ताजमहल का निर्माण किसकी स्मृति में किया गया था?<br><span class="arrow">→</span><span class="ans-text">मुमताज़ महल</span></div>
+
+  <div class="question"><span class="num">26.</span> औरंगज़ेब ने जज़िया कर को पुनः कब लगाया था?<br><span class="arrow">→</span><span class="ans-text">1679 ईस्वी</span></div>
+
+  <div class="question"><span class="num">27.</span> औरंगज़ेब किस धार्मिक नीति के लिए जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">कट्टर सुन्नी नीति</span></div>
+
+  <div class="question"><span class="num">28.</span> मुगल साम्राज्य का अंतिम शासक कौन था?<br><span class="arrow">→</span><span class="ans-text">बहादुर शाह ज़फ़र</span></div>
+
+  <div class="question"><span class="num">29.</span> 1857 के विद्रोह के समय मुगल सम्राट कौन था?<br><span class="arrow">→</span><span class="ans-text">बहादुर शाह ज़फ़र</span></div>
+
+  <div class="question"><span class="num">30.</span> मुगल साम्राज्य के पतन का प्रमुख कारण क्या माना जाता है?<br><span class="arrow">→</span><span class="ans-text">कमज़ोर उत्तराधिकारी और आंतरिक विद्रोह</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 13: विजयनगर एवं बहमनी साम्राज्य -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 13: विजयनगर एवं बहमनी साम्राज्य</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> विजयनगर साम्राज्य की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1336 ईस्वी</span></div>
+
+  <div class="question"><span class="num">2.</span> विजयनगर साम्राज्य की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">हरिहर और बुक्का</span></div>
+
+  <div class="question"><span class="num">3.</span> हरिहर और बुक्का किस संत के शिष्य थे?<br><span class="arrow">→</span><span class="ans-text">विद्यारण्य</span></div>
+
+  <div class="question"><span class="num">4.</span> विजयनगर साम्राज्य की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">विजयनगर (हंपी)</span></div>
+
+  <div class="question"><span class="num">5.</span> विजयनगर साम्राज्य का सबसे शक्तिशाली शासक कौन माना जाता है?<br><span class="arrow">→</span><span class="ans-text">कृष्णदेव राय</span></div>
+
+  <div class="question"><span class="num">6.</span> कृष्णदेव राय किस वंश से संबंधित थे?<br><span class="arrow">→</span><span class="ans-text">तुलुव वंश</span></div>
+
+  <div class="question"><span class="num">7.</span> कृष्णदेव राय के शासनकाल को विजयनगर का स्वर्ण युग क्यों कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">राजनीतिक स्थिरता और सांस्कृतिक उत्कर्ष के कारण</span></div>
+
+  <div class="question"><span class="num">8.</span> कृष्णदेव राय द्वारा रचित ग्रंथ का नाम क्या है?<br><span class="arrow">→</span><span class="ans-text">अमुक्तमाल्यदा</span></div>
+
+  <div class="question"><span class="num">9.</span> विजयनगर साम्राज्य की आधिकारिक भाषा कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">तेलुगु और संस्कृत</span></div>
+
+  <div class="question"><span class="num">10.</span> विजयनगर साम्राज्य में भूमि कर को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">सिस्ट</span></div>
+
+  <div class="question"><span class="num">11.</span> विजयनगर साम्राज्य के नगर प्रशासन का प्रमुख अधिकारी कौन होता था?<br><span class="arrow">→</span><span class="ans-text">नायक</span></div>
+
+  <div class="question"><span class="num">12.</span> विजयनगर साम्राज्य की सैन्य व्यवस्था की प्रमुख विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">घुड़सवार सेना और तोपखाना</span></div>
+
+  <div class="question"><span class="num">13.</span> तालीकोटा का युद्ध किस वर्ष लड़ा गया था?<br><span class="arrow">→</span><span class="ans-text">1565 ईस्वी</span></div>
+
+  <div class="question"><span class="num">14.</span> तालीकोटा के युद्ध में विजयनगर को किससे पराजय मिली?<br><span class="arrow">→</span><span class="ans-text">दक्कन की संयुक्त मुस्लिम सेनाओं से</span></div>
+
+  <div class="question"><span class="num">15.</span> तालीकोटा के युद्ध के समय विजयनगर का शासक कौन था?<br><span class="arrow">→</span><span class="ans-text">राम राय</span></div>
+
+  <div class="question"><span class="num">16.</span> बहमनी साम्राज्य की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">अलाउद्दीन बहमन शाह</span></div>
+
+  <div class="question"><span class="num">17.</span> बहमनी साम्राज्य की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1347 ईस्वी</span></div>
+
+  <div class="question"><span class="num">18.</span> बहमनी साम्राज्य की राजधानी प्रारंभ में कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">गुलबर्गा (अहसानाबाद)</span></div>
+
+  <div class="question"><span class="num">19.</span> बहमनी साम्राज्य की बाद की राजधानी कौन-सी बनी?<br><span class="arrow">→</span><span class="ans-text">बीदर</span></div>
+
+  <div class="question"><span class="num">20.</span> बहमनी साम्राज्य में प्रशासनिक भाषा कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">फारसी</span></div>
+
+  <div class="question"><span class="num">21.</span> बहमनी साम्राज्य के सबसे शक्तिशाली शासक कौन माने जाते हैं?<br><span class="arrow">→</span><span class="ans-text">महमूद गवां (वज़ीर)</span></div>
+
+  <div class="question"><span class="num">22.</span> महमूद गवां किस पद पर कार्यरत थे?<br><span class="arrow">→</span><span class="ans-text">वज़ीर</span></div>
+
+  <div class="question"><span class="num">23.</span> बहमनी साम्राज्य में प्रांतों को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">तराफ</span></div>
+
+  <div class="question"><span class="num">24.</span> बहमनी साम्राज्य का पतन किस कारण हुआ?<br><span class="arrow">→</span><span class="ans-text">आंतरिक संघर्ष और दक्कनी–आफाकी विवाद</span></div>
+
+  <div class="question"><span class="num">25.</span> बहमनी साम्राज्य के पतन के बाद कौन-से राज्य बने?<br><span class="arrow">→</span><span class="ans-text">दक्कन के पाँच सल्तनत</span></div>
+
+  <div class="question"><span class="num">26.</span> दक्कन की पाँच सल्तनतों में से एक अहमदनगर किस वंश द्वारा शासित था?<br><span class="arrow">→</span><span class="ans-text">निज़ामशाही वंश</span></div>
+
+  <div class="question"><span class="num">27.</span> बीजापुर किस वंश के अधीन था?<br><span class="arrow">→</span><span class="ans-text">आदिलशाही वंश</span></div>
+
+  <div class="question"><span class="num">28.</span> गोलकुंडा किस वंश द्वारा शासित था?<br><span class="arrow">→</span><span class="ans-text">कुतुबशाही वंश</span></div>
+
+  <div class="question"><span class="num">29.</span> विजयनगर और बहमनी साम्राज्यों के बीच संघर्ष का प्रमुख कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">कृष्णा–तुंगभद्रा दोआब पर नियंत्रण</span></div>
+
+  <div class="question"><span class="num">30.</span> विजयनगर और बहमनी साम्राज्य का ऐतिहासिक महत्व किस कारण से है?<br><span class="arrow">→</span><span class="ans-text">दक्षिण भारत में प्रशासन, संस्कृति और स्थापत्य के विकास के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 14: मराठा साम्राज्य (Maratha Empire) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 14: मराठा साम्राज्य</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> मराठा साम्राज्य की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">छत्रपति शिवाजी महाराज</span></div>
+
+  <div class="question"><span class="num">2.</span> शिवाजी महाराज का राज्याभिषेक किस वर्ष हुआ था?<br><span class="arrow">→</span><span class="ans-text">1674 ईस्वी</span></div>
+
+  <div class="question"><span class="num">3.</span> शिवाजी महाराज के राज्याभिषेक का स्थान कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">रायगढ़</span></div>
+
+  <div class="question"><span class="num">4.</span> शिवाजी महाराज के पिता का नाम क्या था?<br><span class="arrow">→</span><span class="ans-text">शाहजी भोंसले</span></div>
+
+  <div class="question"><span class="num">5.</span> शिवाजी महाराज की माता का नाम क्या था?<br><span class="arrow">→</span><span class="ans-text">जीजाबाई</span></div>
+
+  <div class="question"><span class="num">6.</span> शिवाजी महाराज के गुरु कौन माने जाते हैं?<br><span class="arrow">→</span><span class="ans-text">समर्थ रामदास</span></div>
+
+  <div class="question"><span class="num">7.</span> शिवाजी महाराज की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">रायगढ़</span></div>
+
+  <div class="question"><span class="num">8.</span> मराठा प्रशासन की केंद्रीय परिषद को क्या कहा जाता था?<br><span class="arrow">→</span><span class="ans-text">अष्टप्रधान</span></div>
+
+  <div class="question"><span class="num">9.</span> अष्टप्रधान परिषद में पेशवा का क्या कार्य था?<br><span class="arrow">→</span><span class="ans-text">प्रधानमंत्री का कार्य</span></div>
+
+  <div class="question"><span class="num">10.</span> शिवाजी महाराज ने किस किले को अपनी राजधानी बनाया था?<br><span class="arrow">→</span><span class="ans-text">रायगढ़ किला</span></div>
+
+  <div class="question"><span class="num">11.</span> मराठा साम्राज्य में ‘चौथ’ कर की दर कितनी थी?<br><span class="arrow">→</span><span class="ans-text">उपज का 1/4 भाग</span></div>
+
+  <div class="question"><span class="num">12.</span> मराठा साम्राज्य में ‘सरदेशमुखी’ कर की दर कितनी थी?<br><span class="arrow">→</span><span class="ans-text">उपज का 1/10 भाग</span></div>
+
+  <div class="question"><span class="num">13.</span> मराठा साम्राज्य की नौसेना का प्रमुख कौन था?<br><span class="arrow">→</span><span class="ans-text">कान्होजी आंग्रे</span></div>
+
+  <div class="question"><span class="num">14.</span> शिवाजी महाराज की सेना की प्रमुख विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">गुरिल्ला युद्ध नीति</span></div>
+
+  <div class="question"><span class="num">15.</span> शिवाजी महाराज और औरंगज़ेब के बीच संघर्ष का प्रमुख कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">दक्कन पर नियंत्रण</span></div>
+
+  <div class="question"><span class="num">16.</span> शिवाजी महाराज की मृत्यु किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1680 ईस्वी</span></div>
+
+  <div class="question"><span class="num">17.</span> शिवाजी महाराज के उत्तराधिकारी कौन बने?<br><span class="arrow">→</span><span class="ans-text">संभाजी</span></div>
+
+  <div class="question"><span class="num">18.</span> पेशवा व्यवस्था की शुरुआत किसके समय हुई?<br><span class="arrow">→</span><span class="ans-text">बालाजी विश्वनाथ</span></div>
+
+  <div class="question"><span class="num">19.</span> मराठा साम्राज्य का वास्तविक शासक पेशवाओं के काल में कौन था?<br><span class="arrow">→</span><span class="ans-text">पेशवा</span></div>
+
+  <div class="question"><span class="num">20.</span> मराठा साम्राज्य का विस्तार सबसे अधिक किस पेशवा के समय हुआ?<br><span class="arrow">→</span><span class="ans-text">बालाजी बाजीराव (नाना साहेब)</span></div>
+
+  <div class="question"><span class="num">21.</span> मराठा साम्राज्य की राजधानी पेशवाओं के समय कहाँ थी?<br><span class="arrow">→</span><span class="ans-text">पुणे</span></div>
+
+  <div class="question"><span class="num">22.</span> पानीपत का तृतीय युद्ध किस वर्ष लड़ा गया था?<br><span class="arrow">→</span><span class="ans-text">1761 ईस्वी</span></div>
+
+  <div class="question"><span class="num">23.</span> पानीपत के तृतीय युद्ध में मराठों को किससे पराजय मिली?<br><span class="arrow">→</span><span class="ans-text">अहमद शाह अब्दाली</span></div>
+
+  <div class="question"><span class="num">24.</span> पानीपत के तृतीय युद्ध के समय मराठों का सेनापति कौन था?<br><span class="arrow">→</span><span class="ans-text">सदाशिवराव भाऊ</span></div>
+
+  <div class="question"><span class="num">25.</span> मराठा साम्राज्य के पतन का प्रमुख कारण क्या माना जाता है?<br><span class="arrow">→</span><span class="ans-text">आंतरिक संघर्ष और यूरोपीय शक्ति का उदय</span></div>
+
+  <div class="question"><span class="num">26.</span> मराठा साम्राज्य में भूमि कर व्यवस्था किस पर आधारित थी?<br><span class="arrow">→</span><span class="ans-text">उपज पर आधारित</span></div>
+
+  <div class="question"><span class="num">27.</span> मराठा प्रशासन में ग्राम का प्रमुख अधिकारी कौन होता था?<br><span class="arrow">→</span><span class="ans-text">पाटिल</span></div>
+
+  <div class="question"><span class="num">28.</span> मराठा साम्राज्य में न्याय का सर्वोच्च अधिकारी कौन था?<br><span class="arrow">→</span><span class="ans-text">छत्रपति</span></div>
+
+  <div class="question"><span class="num">29.</span> मराठा साम्राज्य का सामाजिक आधार मुख्यतः क्या था?<br><span class="arrow">→</span><span class="ans-text">मराठा किसान और योद्धा वर्ग</span></div>
+
+  <div class="question"><span class="num">30.</span> मराठा साम्राज्य का ऐतिहासिक महत्व किस कारण से है?<br><span class="arrow">→</span><span class="ans-text">मुगल सत्ता को चुनौती देने और स्वदेशी शासन स्थापित करने के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 15: यूरोपीय शक्तियों का आगमन (Arrival of Europeans in India) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 15: यूरोपीय शक्तियों का आगमन</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत में सर्वप्रथम आने वाले यूरोपीय कौन थे?<br><span class="arrow">→</span><span class="ans-text">पुर्तगाली</span></div>
+
+  <div class="question"><span class="num">2.</span> भारत का समुद्री मार्ग खोजने वाला यूरोपीय यात्री कौन था?<br><span class="arrow">→</span><span class="ans-text">वास्को-द-गामा</span></div>
+
+  <div class="question"><span class="num">3.</span> वास्को-द-गामा भारत कब पहुँचा था?<br><span class="arrow">→</span><span class="ans-text">1498 ईस्वी</span></div>
+
+  <div class="question"><span class="num">4.</span> वास्को-द-गामा भारत में कहाँ उतरा था?<br><span class="arrow">→</span><span class="ans-text">कालीकट</span></div>
+
+  <div class="question"><span class="num">5.</span> भारत में पुर्तगालियों की पहली फैक्ट्री कहाँ स्थापित हुई थी?<br><span class="arrow">→</span><span class="ans-text">कोचीन</span></div>
+
+  <div class="question"><span class="num">6.</span> भारत में पुर्तगालियों की राजधानी कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">गोवा</span></div>
+
+  <div class="question"><span class="num">7.</span> भारत में पुर्तगालियों का पहला गवर्नर कौन था?<br><span class="arrow">→</span><span class="ans-text">फ्रांसिस्को-द-अल्मीडा</span></div>
+
+  <div class="question"><span class="num">8.</span> भारत में पुर्तगालियों का सबसे शक्तिशाली गवर्नर कौन माना जाता है?<br><span class="arrow">→</span><span class="ans-text">अल्फांसो-द-अल्बुकर्क</span></div>
+
+  <div class="question"><span class="num">9.</span> अल्बुकर्क ने गोवा पर कब अधिकार किया था?<br><span class="arrow">→</span><span class="ans-text">1510 ईस्वी</span></div>
+
+  <div class="question"><span class="num">10.</span> भारत में डच ईस्ट इंडिया कंपनी की स्थापना कब हुई थी?<br><span class="arrow">→</span><span class="ans-text">1602 ईस्वी</span></div>
+
+  <div class="question"><span class="num">11.</span> डचों की भारत में पहली फैक्ट्री कहाँ स्थापित हुई थी?<br><span class="arrow">→</span><span class="ans-text">मसुलीपट्टनम</span></div>
+
+  <div class="question"><span class="num">12.</span> भारत में डचों का मुख्य व्यापारिक केंद्र कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">पुलिकट</span></div>
+
+  <div class="question"><span class="num">13.</span> भारत में अंग्रेजी ईस्ट इंडिया कंपनी की स्थापना कब हुई थी?<br><span class="arrow">→</span><span class="ans-text">1600 ईस्वी</span></div>
+
+  <div class="question"><span class="num">14.</span> अंग्रेजी ईस्ट इंडिया कंपनी को चार्टर किसने प्रदान किया था?<br><span class="arrow">→</span><span class="ans-text">क्वीन एलिज़ाबेथ प्रथम</span></div>
+
+  <div class="question"><span class="num">15.</span> भारत में अंग्रेजों की पहली फैक्ट्री कहाँ स्थापित हुई थी?<br><span class="arrow">→</span><span class="ans-text">सूरत</span></div>
+
+  <div class="question"><span class="num">16.</span> भारत में फ्रांसीसी ईस्ट इंडिया कंपनी की स्थापना कब हुई थी?<br><span class="arrow">→</span><span class="ans-text">1664 ईस्वी</span></div>
+
+  <div class="question"><span class="num">17.</span> भारत में फ्रांसीसियों का प्रमुख केंद्र कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">पॉन्डिचेरी</span></div>
+
+  <div class="question"><span class="num">18.</span> भारत में डेनमार्क की पहली फैक्ट्री कहाँ थी?<br><span class="arrow">→</span><span class="ans-text">त्रांक्वेबार</span></div>
+
+  <div class="question"><span class="num">19.</span> भारत में यूरोपीय शक्तियों के आगमन का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">व्यापार</span></div>
+
+  <div class="question"><span class="num">20.</span> भारत में यूरोपीय शक्तियों के बीच संघर्ष का मुख्य कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">व्यापारिक प्रतिस्पर्धा</span></div>
+
+  <div class="question"><span class="num">21.</span> भारत में अंग्रेजों और फ्रांसीसियों के बीच हुए युद्धों को क्या कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">कर्नाटक युद्ध</span></div>
+
+  <div class="question"><span class="num">22.</span> प्रथम कर्नाटक युद्ध किसके बीच लड़ा गया था?<br><span class="arrow">→</span><span class="ans-text">अंग्रेजों और फ्रांसीसियों के बीच</span></div>
+
+  <div class="question"><span class="num">23.</span> कर्नाटक युद्धों का अंतिम परिणाम क्या हुआ?<br><span class="arrow">→</span><span class="ans-text">भारत में अंग्रेजों की सर्वोच्चता</span></div>
+
+  <div class="question"><span class="num">24.</span> भारत में सबसे पहले राजनीतिक शक्ति के रूप में कौन उभरा?<br><span class="arrow">→</span><span class="ans-text">अंग्रेज</span></div>
+
+  <div class="question"><span class="num">25.</span> यूरोपीय शक्तियों के आगमन से भारत के व्यापार पर क्या प्रभाव पड़ा?<br><span class="arrow">→</span><span class="ans-text">विदेशी व्यापार में वृद्धि</span></div>
+
+  <div class="question"><span class="num">26.</span> भारत में पुर्तगालियों के पतन का प्रमुख कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">धार्मिक असहिष्णुता और कमजोर प्रशासन</span></div>
+
+  <div class="question"><span class="num">27.</span> भारत में डच शक्ति के पतन का प्रमुख कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">अंग्रेजों से प्रतिस्पर्धा में हार</span></div>
+
+  <div class="question"><span class="num">28.</span> भारत में फ्रांसीसियों की असफलता का मुख्य कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">अंग्रेजों की सैन्य और नौसैनिक शक्ति</span></div>
+
+  <div class="question"><span class="num">29.</span> भारत में अंग्रेजों की सफलता का मुख्य कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">मजबूत नौसेना और बेहतर संगठन</span></div>
+
+  <div class="question"><span class="num">30.</span> भारत में यूरोपीय शक्तियों के आगमन का सबसे बड़ा ऐतिहासिक परिणाम क्या रहा?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश औपनिवेशिक शासन की स्थापना</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 16: ब्रिटिश ईस्ट इंडिया कंपनी (British East India Company) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 16: ब्रिटिश ईस्ट इंडिया कंपनी</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> ब्रिटिश ईस्ट इंडिया कंपनी की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1600 ईस्वी</span></div>
+
+  <div class="question"><span class="num">2.</span> ब्रिटिश ईस्ट इंडिया कंपनी को चार्टर किसने प्रदान किया था?<br><span class="arrow">→</span><span class="ans-text">क्वीन एलिज़ाबेथ प्रथम</span></div>
+
+  <div class="question"><span class="num">3.</span> भारत में अंग्रेजों की पहली फैक्ट्री कहाँ स्थापित हुई थी?<br><span class="arrow">→</span><span class="ans-text">सूरत</span></div>
+
+  <div class="question"><span class="num">4.</span> भारत में अंग्रेजों की पहली स्थायी बस्ती किस स्थान पर बनी?<br><span class="arrow">→</span><span class="ans-text">मद्रास (फोर्ट सेंट जॉर्ज)</span></div>
+
+  <div class="question"><span class="num">5.</span> भारत में ब्रिटिश ईस्ट इंडिया कंपनी की राजधानी प्रारंभ में कहाँ थी?<br><span class="arrow">→</span><span class="ans-text">सूरत</span></div>
+
+  <div class="question"><span class="num">6.</span> भारत में कंपनी शासन का वास्तविक संस्थापक किसे माना जाता है?<br><span class="arrow">→</span><span class="ans-text">रॉबर्ट क्लाइव</span></div>
+
+  <div class="question"><span class="num">7.</span> प्लासी का युद्ध किस वर्ष लड़ा गया था?<br><span class="arrow">→</span><span class="ans-text">1757 ईस्वी</span></div>
+
+  <div class="question"><span class="num">8.</span> प्लासी के युद्ध में अंग्रेजों का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">रॉबर्ट क्लाइव</span></div>
+
+  <div class="question"><span class="num">9.</span> प्लासी के युद्ध में बंगाल का नवाब कौन था?<br><span class="arrow">→</span><span class="ans-text">सिराजुद्दौला</span></div>
+
+  <div class="question"><span class="num">10.</span> प्लासी के युद्ध में अंग्रेजों की जीत का मुख्य कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">मीर जाफर का विश्वासघात</span></div>
+
+  <div class="question"><span class="num">11.</span> प्लासी के युद्ध के बाद बंगाल का नवाब किसे बनाया गया?<br><span class="arrow">→</span><span class="ans-text">मीर जाफर</span></div>
+
+  <div class="question"><span class="num">12.</span> बक्सर का युद्ध किस वर्ष लड़ा गया था?<br><span class="arrow">→</span><span class="ans-text">1764 ईस्वी</span></div>
+
+  <div class="question"><span class="num">13.</span> बक्सर के युद्ध में अंग्रेजों का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">हेक्टर मुनरो</span></div>
+
+  <div class="question"><span class="num">14.</span> बक्सर के युद्ध में अंग्रेजों के विरुद्ध किन भारतीय शासकों ने संयुक्त मोर्चा बनाया था?<br><span class="arrow">→</span><span class="ans-text">मीर कासिम, शुजाउद्दौला और शाह आलम द्वितीय</span></div>
+
+  <div class="question"><span class="num">15.</span> बक्सर के युद्ध के बाद अंग्रेजों को कौन-सा अधिकार प्राप्त हुआ?<br><span class="arrow">→</span><span class="ans-text">दीवानी अधिकार</span></div>
+
+  <div class="question"><span class="num">16.</span> इलाहाबाद की संधि किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1765 ईस्वी</span></div>
+
+  <div class="question"><span class="num">17.</span> इलाहाबाद की संधि किसके बीच हुई थी?<br><span class="arrow">→</span><span class="ans-text">अंग्रेजों और शाह आलम द्वितीय के बीच</span></div>
+
+  <div class="question"><span class="num">18.</span> इलाहाबाद की संधि के अंतर्गत कंपनी को किन प्रांतों की दीवानी मिली?<br><span class="arrow">→</span><span class="ans-text">बंगाल, बिहार और उड़ीसा</span></div>
+
+  <div class="question"><span class="num">19.</span> दीवानी अधिकार मिलने से कंपनी को क्या लाभ हुआ?<br><span class="arrow">→</span><span class="ans-text">राजस्व संग्रह का अधिकार</span></div>
+
+  <div class="question"><span class="num">20.</span> बंगाल में द्वैध शासन की शुरुआत किसने की थी?<br><span class="arrow">→</span><span class="ans-text">रॉबर्ट क्लाइव</span></div>
+
+  <div class="question"><span class="num">21.</span> द्वैध शासन की व्यवस्था किस वर्ष लागू की गई थी?<br><span class="arrow">→</span><span class="ans-text">1765 ईस्वी</span></div>
+
+  <div class="question"><span class="num">22.</span> बंगाल में द्वैध शासन की समाप्ति किसने की?<br><span class="arrow">→</span><span class="ans-text">वारेन हेस्टिंग्स</span></div>
+
+  <div class="question"><span class="num">23.</span> भारत का पहला गवर्नर-जनरल कौन बना?<br><span class="arrow">→</span><span class="ans-text">वारेन हेस्टिंग्स</span></div>
+
+  <div class="question"><span class="num">24.</span> ब्रिटिश ईस्ट इंडिया कंपनी ने भारत में शासन स्थापित करने के लिए कौन-सी नीति अपनाई?<br><span class="arrow">→</span><span class="ans-text">सैन्य विजय और कूटनीति</span></div>
+
+  <div class="question"><span class="num">25.</span> ब्रिटिश ईस्ट इंडिया कंपनी का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">व्यापार और लाभ अर्जन</span></div>
+
+  <div class="question"><span class="num">26.</span> कंपनी शासन के दौरान भारत से सर्वाधिक निर्यात कौन-सी वस्तु थी?<br><span class="arrow">→</span><span class="ans-text">कपड़ा</span></div>
+
+  <div class="question"><span class="num">27.</span> ब्रिटिश ईस्ट इंडिया कंपनी ने भारत में अपनी सेना किस उद्देश्य से बनाई?<br><span class="arrow">→</span><span class="ans-text">क्षेत्रीय नियंत्रण और सुरक्षा के लिए</span></div>
+
+  <div class="question"><span class="num">28.</span> भारत में अंग्रेजी सत्ता के विस्तार का सबसे निर्णायक युद्ध कौन-सा माना जाता है?<br><span class="arrow">→</span><span class="ans-text">बक्सर का युद्ध</span></div>
+
+  <div class="question"><span class="num">29.</span> ब्रिटिश ईस्ट इंडिया कंपनी का भारत में शासन कब तक रहा?<br><span class="arrow">→</span><span class="ans-text">1858 ईस्वी तक</span></div>
+
+  <div class="question"><span class="num">30.</span> ब्रिटिश ईस्ट इंडिया कंपनी के शासन का अंत किस घटना के बाद हुआ?<br><span class="arrow">→</span><span class="ans-text">1857 के विद्रोह के बाद</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 17: भारत में महिला सुधार आंदोलन (Women Reform Movement in India) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 17: भारत में महिला सुधार आंदोलन</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत में महिला सुधार आंदोलन का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">स्त्रियों की सामाजिक स्थिति में सुधार</span></div>
+
+  <div class="question"><span class="num">2.</span> सती प्रथा उन्मूलन किस वर्ष किया गया था?<br><span class="arrow">→</span><span class="ans-text">1829 ईस्वी</span></div>
+
+  <div class="question"><span class="num">3.</span> सती प्रथा उन्मूलन के लिए किसने प्रमुख भूमिका निभाई थी?<br><span class="arrow">→</span><span class="ans-text">राजा राममोहन राय</span></div>
+
+  <div class="question"><span class="num">4.</span> सती प्रथा को समाप्त करने वाला गवर्नर-जनरल कौन था?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड विलियम बेंटिक</span></div>
+
+  <div class="question"><span class="num">5.</span> विधवा पुनर्विवाह अधिनियम किस वर्ष पारित हुआ था?<br><span class="arrow">→</span><span class="ans-text">1856 ईस्वी</span></div>
+
+  <div class="question"><span class="num">6.</span> विधवा पुनर्विवाह आंदोलन के प्रमुख समर्थक कौन थे?<br><span class="arrow">→</span><span class="ans-text">ईश्वरचंद्र विद्यासागर</span></div>
+
+  <div class="question"><span class="num">7.</span> महिला शिक्षा के क्षेत्र में अग्रणी सुधारक कौन थे?<br><span class="arrow">→</span><span class="ans-text">सावित्रीबाई फुले</span></div>
+
+  <div class="question"><span class="num">8.</span> भारत में बालिका शिक्षा के लिए पहला विद्यालय किसने खोला था?<br><span class="arrow">→</span><span class="ans-text">सावित्रीबाई फुले और ज्योतिबा फुले</span></div>
+
+  <div class="question"><span class="num">9.</span> महिला शिक्षा के लिए कार्य करने वाली पहली भारतीय महिला कौन थीं?<br><span class="arrow">→</span><span class="ans-text">सावित्रीबाई फुले</span></div>
+
+  <div class="question"><span class="num">10.</span> बाल विवाह के विरोध में प्रमुख कानून कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">शारदा अधिनियम (1929)</span></div>
+
+  <div class="question"><span class="num">11.</span> शारदा अधिनियम को किस नाम से जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">बाल विवाह निरोधक अधिनियम</span></div>
+
+  <div class="question"><span class="num">12.</span> भारत में महिला सुधार आंदोलन का आरंभ किस काल में हुआ?<br><span class="arrow">→</span><span class="ans-text">19वीं शताब्दी</span></div>
+
+  <div class="question"><span class="num">13.</span> महिला सुधार आंदोलन से संबंधित प्रमुख संगठन कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">ब्रह्म समाज</span></div>
+
+  <div class="question"><span class="num">14.</span> ब्रह्म समाज की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">राजा राममोहन राय</span></div>
+
+  <div class="question"><span class="num">15.</span> महिला सुधार आंदोलन में आर्य समाज का योगदान किस रूप में था?<br><span class="arrow">→</span><span class="ans-text">स्त्री शिक्षा और सामाजिक समानता</span></div>
+
+  <div class="question"><span class="num">16.</span> आर्य समाज की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">स्वामी दयानंद सरस्वती</span></div>
+
+  <div class="question"><span class="num">17.</span> मुस्लिम समाज में महिला सुधार के लिए किसने प्रयास किए?<br><span class="arrow">→</span><span class="ans-text">बेगम रोकैया</span></div>
+
+  <div class="question"><span class="num">18.</span> महिला सुधार आंदोलन का सबसे बड़ा प्रभाव किस क्षेत्र में पड़ा?<br><span class="arrow">→</span><span class="ans-text">शिक्षा और सामाजिक अधिकार</span></div>
+
+  <div class="question"><span class="num">19.</span> भारत में पहली महिला स्नातक कौन बनीं?<br><span class="arrow">→</span><span class="ans-text">कादंबिनी गांगुली</span></div>
+
+  <div class="question"><span class="num">20.</span> कादंबिनी गांगुली किस क्षेत्र से संबंधित थीं?<br><span class="arrow">→</span><span class="ans-text">चिकित्सा</span></div>
+
+  <div class="question"><span class="num">21.</span> महिला सुधार आंदोलन में पंडिता रमाबाई का योगदान किस क्षेत्र में था?<br><span class="arrow">→</span><span class="ans-text">महिला शिक्षा और विधवा उत्थान</span></div>
+
+  <div class="question"><span class="num">22.</span> पंडिता रमाबाई द्वारा स्थापित संस्था का नाम क्या था?<br><span class="arrow">→</span><span class="ans-text">शारदा सदन</span></div>
+
+  <div class="question"><span class="num">23.</span> महिला सुधार आंदोलन के अंतर्गत स्त्रियों को कौन-सा कानूनी अधिकार मिला?<br><span class="arrow">→</span><span class="ans-text">विधवा पुनर्विवाह का अधिकार</span></div>
+
+  <div class="question"><span class="num">24.</span> महिला सुधार आंदोलन का विरोध मुख्यतः किस कारण हुआ?<br><span class="arrow">→</span><span class="ans-text">रूढ़िवादी सामाजिक परंपराएँ</span></div>
+
+  <div class="question"><span class="num">25.</span> महिला सुधार आंदोलन का दीर्घकालिक प्रभाव क्या रहा?<br><span class="arrow">→</span><span class="ans-text">महिलाओं की सामाजिक स्थिति में सुधार</span></div>
+
+  <div class="question"><span class="num">26.</span> भारत में महिला शिक्षा के प्रसार का सबसे बड़ा साधन क्या बना?<br><span class="arrow">→</span><span class="ans-text">विद्यालयों की स्थापना</span></div>
+
+  <div class="question"><span class="num">27.</span> महिला सुधार आंदोलन से किस प्रथा का अंत हुआ?<br><span class="arrow">→</span><span class="ans-text">सती प्रथा</span></div>
+
+  <div class="question"><span class="num">28.</span> महिला सुधार आंदोलन के कारण किस सामाजिक वर्ग को सबसे अधिक लाभ हुआ?<br><span class="arrow">→</span><span class="ans-text">स्त्रियाँ</span></div>
+
+  <div class="question"><span class="num">29.</span> महिला सुधार आंदोलन ने किस प्रकार के समाज की नींव रखी?<br><span class="arrow">→</span><span class="ans-text">आधुनिक और समानतामूलक समाज</span></div>
+
+  <div class="question"><span class="num">30.</span> भारत में महिला सुधार आंदोलन का ऐतिहासिक महत्व किस कारण से है?<br><span class="arrow">→</span><span class="ans-text">स्त्री अधिकारों और सामाजिक जागरूकता के विकास के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 18: भारतीय शिक्षा प्रणाली का विकास (Development of Education System in India) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 18: भारतीय शिक्षा प्रणाली का विकास</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत में आधुनिक शिक्षा प्रणाली की शुरुआत किस काल में मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश काल में</span></div>
+
+  <div class="question"><span class="num">2.</span> आधुनिक शिक्षा के विकास में सबसे महत्वपूर्ण व्यक्ति कौन माने जाते हैं?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड मैकॉले</span></div>
+
+  <div class="question"><span class="num">3.</span> मैकॉले का मिनट किस वर्ष प्रस्तुत किया गया था?<br><span class="arrow">→</span><span class="ans-text">1835 ईस्वी</span></div>
+
+  <div class="question"><span class="num">4.</span> मैकॉले मिनट का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">अंग्रेजी शिक्षा का प्रसार</span></div>
+
+  <div class="question"><span class="num">5.</span> मैकॉले मिनट के बाद शिक्षा का माध्यम क्या बनाया गया?<br><span class="arrow">→</span><span class="ans-text">अंग्रेजी</span></div>
+
+  <div class="question"><span class="num">6.</span> वुड्स डिस्पैच किस वर्ष जारी किया गया था?<br><span class="arrow">→</span><span class="ans-text">1854 ईस्वी</span></div>
+
+  <div class="question"><span class="num">7.</span> वुड्स डिस्पैच को किस नाम से जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">भारतीय शिक्षा का मैग्नाकार्टा</span></div>
+
+  <div class="question"><span class="num">8.</span> वुड्स डिस्पैच के अनुसार शिक्षा का प्रमुख उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">व्यापक शिक्षा व्यवस्था का विकास</span></div>
+
+  <div class="question"><span class="num">9.</span> भारत में पहले विश्वविद्यालयों की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1857 ईस्वी</span></div>
+
+  <div class="question"><span class="num">10.</span> 1857 में स्थापित तीन विश्वविद्यालय कौन-से थे?<br><span class="arrow">→</span><span class="ans-text">कलकत्ता, बॉम्बे और मद्रास</span></div>
+
+  <div class="question"><span class="num">11.</span> भारत का पहला विश्वविद्यालय कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">कलकत्ता विश्वविद्यालय</span></div>
+
+  <div class="question"><span class="num">12.</span> भारत में शिक्षा के प्रशासन के लिए किस आयोग की स्थापना हुई?<br><span class="arrow">→</span><span class="ans-text">हंटर आयोग</span></div>
+
+  <div class="question"><span class="num">13.</span> हंटर आयोग की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1882 ईस्वी</span></div>
+
+  <div class="question"><span class="num">14.</span> हंटर आयोग का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">प्राथमिक शिक्षा का विस्तार</span></div>
+
+  <div class="question"><span class="num">15.</span> भारत में तकनीकी शिक्षा की शुरुआत किस संस्था से मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">रूड़की इंजीनियरिंग कॉलेज</span></div>
+
+  <div class="question"><span class="num">16.</span> रूड़की इंजीनियरिंग कॉलेज की स्थापना कब हुई थी?<br><span class="arrow">→</span><span class="ans-text">1847 ईस्वी</span></div>
+
+  <div class="question"><span class="num">17.</span> भारतीय शिक्षा प्रणाली में प्राथमिक शिक्षा पर बल किस आयोग ने दिया?<br><span class="arrow">→</span><span class="ans-text">हंटर आयोग</span></div>
+
+  <div class="question"><span class="num">18.</span> भारत में विश्वविद्यालय शिक्षा को संगठित करने वाला अधिनियम कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">भारतीय विश्वविद्यालय अधिनियम, 1904</span></div>
+
+  <div class="question"><span class="num">19.</span> भारतीय विश्वविद्यालय अधिनियम 1904 किस वायसराय के समय लागू हुआ?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड कर्जन</span></div>
+
+  <div class="question"><span class="num">20.</span> भारत में महिला शिक्षा को बढ़ावा देने वाली पहली संस्था कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">बेथ्यून स्कूल</span></div>
+
+  <div class="question"><span class="num">21.</span> बेथ्यून स्कूल की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">जे. ई. डी. बेथ्यून</span></div>
+
+  <div class="question"><span class="num">22.</span> भारत में माध्यमिक शिक्षा पर बल किस आयोग ने दिया?<br><span class="arrow">→</span><span class="ans-text">सैडलर आयोग</span></div>
+
+  <div class="question"><span class="num">23.</span> सैडलर आयोग की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1917 ईस्वी</span></div>
+
+  <div class="question"><span class="num">24.</span> सैडलर आयोग का संबंध मुख्यतः किससे था?<br><span class="arrow">→</span><span class="ans-text">विश्वविद्यालय शिक्षा</span></div>
+
+  <div class="question"><span class="num">25.</span> भारत में राष्ट्रीय शिक्षा आंदोलन का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">महात्मा गांधी</span></div>
+
+  <div class="question"><span class="num">26.</span> गांधीजी द्वारा प्रस्तावित शिक्षा पद्धति को क्या कहा गया?<br><span class="arrow">→</span><span class="ans-text">बुनियादी शिक्षा (नाई तालीम)</span></div>
+
+  <div class="question"><span class="num">27.</span> वर्धा योजना किससे संबंधित थी?<br><span class="arrow">→</span><span class="ans-text">बुनियादी शिक्षा से</span></div>
+
+  <div class="question"><span class="num">28.</span> वर्धा योजना किस वर्ष प्रस्तुत की गई थी?<br><span class="arrow">→</span><span class="ans-text">1937 ईस्वी</span></div>
+
+  <div class="question"><span class="num">29.</span> ब्रिटिश शिक्षा प्रणाली का प्रमुख उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">क्लर्क वर्ग तैयार करना</span></div>
+
+  <div class="question"><span class="num">30.</span> भारतीय शिक्षा प्रणाली के विकास का ऐतिहासिक महत्व क्या है?<br><span class="arrow">→</span><span class="ans-text">आधुनिक शिक्षा और बौद्धिक जागरूकता का विकास</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 19: 1857 का विद्रोह (Revolt of 1857) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 19: 1857 का विद्रोह</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> 1857 के विद्रोह को भारतीय इतिहास में किस नाम से भी जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">प्रथम स्वतंत्रता संग्राम</span></div>
+
+  <div class="question"><span class="num">2.</span> 1857 का विद्रोह किस वर्ष प्रारंभ हुआ था?<br><span class="arrow">→</span><span class="ans-text">1857 ईस्वी</span></div>
+
+  <div class="question"><span class="num">3.</span> 1857 के विद्रोह की शुरुआत किस स्थान से हुई थी?<br><span class="arrow">→</span><span class="ans-text">मेरठ</span></div>
+
+  <div class="question"><span class="num">4.</span> 1857 के विद्रोह की तिथि क्या मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">10 मई 1857</span></div>
+
+  <div class="question"><span class="num">5.</span> 1857 के विद्रोह का तात्कालिक कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">चर्बी लगे कारतूस</span></div>
+
+  <div class="question"><span class="num">6.</span> चर्बी लगे कारतूस किस राइफल से संबंधित थे?<br><span class="arrow">→</span><span class="ans-text">एनफील्ड राइफल</span></div>
+
+  <div class="question"><span class="num">7.</span> 1857 के विद्रोह के समय भारत का गवर्नर-जनरल कौन था?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड कैनिंग</span></div>
+
+  <div class="question"><span class="num">8.</span> दिल्ली में 1857 के विद्रोह का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">बहादुर शाह ज़फ़र</span></div>
+
+  <div class="question"><span class="num">9.</span> बहादुर शाह ज़फ़र को विद्रोहियों ने किस पद पर बैठाया था?<br><span class="arrow">→</span><span class="ans-text">भारत का सम्राट</span></div>
+
+  <div class="question"><span class="num">10.</span> कानपुर में 1857 के विद्रोह का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">नाना साहेब</span></div>
+
+  <div class="question"><span class="num">11.</span> कानपुर में अंग्रेजी सेना का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">जनरल हैवलॉक</span></div>
+
+  <div class="question"><span class="num">12.</span> लखनऊ में 1857 के विद्रोह का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">बेगम हज़रत महल</span></div>
+
+  <div class="question"><span class="num">13.</span> झाँसी में 1857 के विद्रोह का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">रानी लक्ष्मीबाई</span></div>
+
+  <div class="question"><span class="num">14.</span> ग्वालियर में 1857 के विद्रोह का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">तांत्या टोपे</span></div>
+
+  <div class="question"><span class="num">15.</span> बिहार में 1857 के विद्रोह का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">कुंवर सिंह</span></div>
+
+  <div class="question"><span class="num">16.</span> 1857 के विद्रोह में अवध के नवाब कौन थे?<br><span class="arrow">→</span><span class="ans-text">वाजिद अली शाह</span></div>
+
+  <div class="question"><span class="num">17.</span> 1857 के विद्रोह में किस नीति ने असंतोष को बढ़ाया?<br><span class="arrow">→</span><span class="ans-text">व्यपगत का सिद्धांत</span></div>
+
+  <div class="question"><span class="num">18.</span> व्यपगत के सिद्धांत को किस गवर्नर-जनरल ने लागू किया था?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड डलहौजी</span></div>
+
+  <div class="question"><span class="num">19.</span> 1857 के विद्रोह के असफल होने का प्रमुख कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">संगठित नेतृत्व का अभाव</span></div>
+
+  <div class="question"><span class="num">20.</span> 1857 के विद्रोह में शिक्षित वर्ग ने भाग क्यों नहीं लिया?<br><span class="arrow">→</span><span class="ans-text">विद्रोह की असफलता का भय</span></div>
+
+  <div class="question"><span class="num">21.</span> 1857 के विद्रोह के बाद भारत का शासन किसके हाथों में चला गया?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश क्राउन</span></div>
+
+  <div class="question"><span class="num">22.</span> 1857 के विद्रोह के बाद कौन-सा अधिनियम पारित किया गया?<br><span class="arrow">→</span><span class="ans-text">भारत शासन अधिनियम, 1858</span></div>
+
+  <div class="question"><span class="num">23.</span> भारत शासन अधिनियम 1858 के तहत भारत का शासन किसे सौंपा गया?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश महारानी</span></div>
+
+  <div class="question"><span class="num">24.</span> भारत शासन अधिनियम 1858 के बाद भारत का पहला वायसराय कौन बना?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड कैनिंग</span></div>
+
+  <div class="question"><span class="num">25.</span> 1857 के विद्रोह के बाद ईस्ट इंडिया कंपनी का क्या हुआ?<br><span class="arrow">→</span><span class="ans-text">कंपनी का शासन समाप्त कर दिया गया</span></div>
+
+  <div class="question"><span class="num">26.</span> 1857 के विद्रोह का सबसे बड़ा परिणाम क्या रहा?<br><span class="arrow">→</span><span class="ans-text">कंपनी शासन का अंत</span></div>
+
+  <div class="question"><span class="num">27.</span> 1857 के विद्रोह के बाद सेना में क्या परिवर्तन किया गया?<br><span class="arrow">→</span><span class="ans-text">भारतीय सैनिकों की संख्या घटाई गई</span></div>
+
+  <div class="question"><span class="num">28.</span> 1857 के विद्रोह के बाद रियासतों के प्रति नीति कैसी हो गई?<br><span class="arrow">→</span><span class="ans-text">अनुकूल नीति अपनाई गई</span></div>
+
+  <div class="question"><span class="num">29.</span> 1857 के विद्रोह का भारतीय राष्ट्रीय आंदोलन पर क्या प्रभाव पड़ा?<br><span class="arrow">→</span><span class="ans-text">राष्ट्रीय चेतना का विकास</span></div>
+
+  <div class="question"><span class="num">30.</span> 1857 के विद्रोह का ऐतिहासिक महत्व किस कारण से है?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश शासन के विरुद्ध संगठित प्रतिरोध के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 20: सामाजिक-धार्मिक सुधार आंदोलन (Socio-Religious Reform Movements) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 20: सामाजिक-धार्मिक सुधार आंदोलन</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत में सामाजिक-धार्मिक सुधार आंदोलन मुख्यतः किस शताब्दी में प्रारंभ हुए?<br><span class="arrow">→</span><span class="ans-text">19वीं शताब्दी</span></div>
+
+  <div class="question"><span class="num">2.</span> सामाजिक-धार्मिक सुधार आंदोलनों का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">सामाजिक कुरीतियों का उन्मूलन</span></div>
+
+  <div class="question"><span class="num">3.</span> ब्रह्म समाज की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">राजा राममोहन राय</span></div>
+
+  <div class="question"><span class="num">4.</span> ब्रह्म समाज की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1828 ईस्वी</span></div>
+
+  <div class="question"><span class="num">5.</span> ब्रह्म समाज का मुख्य सिद्धांत क्या था?<br><span class="arrow">→</span><span class="ans-text">एकेश्वरवाद</span></div>
+
+  <div class="question"><span class="num">6.</span> आर्य समाज की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">स्वामी दयानंद सरस्वती</span></div>
+
+  <div class="question"><span class="num">7.</span> आर्य समाज की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1875 ईस्वी</span></div>
+
+  <div class="question"><span class="num">8.</span> आर्य समाज का मुख्य नारा क्या था?<br><span class="arrow">→</span><span class="ans-text">वेदों की ओर लौटो</span></div>
+
+  <div class="question"><span class="num">9.</span> प्रार्थना समाज की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">आत्माराम पांडुरंग</span></div>
+
+  <div class="question"><span class="num">10.</span> प्रार्थना समाज का प्रमुख कार्यक्षेत्र कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">महाराष्ट्र</span></div>
+
+  <div class="question"><span class="num">11.</span> रामकृष्ण मिशन की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">स्वामी विवेकानंद</span></div>
+
+  <div class="question"><span class="num">12.</span> रामकृष्ण मिशन की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1897 ईस्वी</span></div>
+
+  <div class="question"><span class="num">13.</span> रामकृष्ण मिशन का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">मानव सेवा और आध्यात्मिक उत्थान</span></div>
+
+  <div class="question"><span class="num">14.</span> स्वामी विवेकानंद ने शिकागो धर्म सम्मेलन में भारत का प्रतिनिधित्व कब किया था?<br><span class="arrow">→</span><span class="ans-text">1893 ईस्वी</span></div>
+
+  <div class="question"><span class="num">15.</span> अलीगढ़ आंदोलन के संस्थापक कौन थे?<br><span class="arrow">→</span><span class="ans-text">सर सैयद अहमद खान</span></div>
+
+  <div class="question"><span class="num">16.</span> अलीगढ़ आंदोलन का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">मुस्लिम समाज में आधुनिक शिक्षा का प्रसार</span></div>
+
+  <div class="question"><span class="num">17.</span> अलीगढ़ कॉलेज की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1875 ईस्वी</span></div>
+
+  <div class="question"><span class="num">18.</span> थियोसोफिकल सोसाइटी की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">मैडम ब्लावात्स्की और कर्नल ओल्कॉट</span></div>
+
+  <div class="question"><span class="num">19.</span> भारत में थियोसोफिकल सोसाइटी का मुख्य केंद्र कहाँ था?<br><span class="arrow">→</span><span class="ans-text">अड्यार (मद्रास)</span></div>
+
+  <div class="question"><span class="num">20.</span> थियोसोफिकल सोसाइटी का भारत में प्रसार किसने किया?<br><span class="arrow">→</span><span class="ans-text">एनी बेसेंट</span></div>
+
+  <div class="question"><span class="num">21.</span> यंग बंगाल आंदोलन के प्रवर्तक कौन थे?<br><span class="arrow">→</span><span class="ans-text">हेनरी विवियन डेरोज़ियो</span></div>
+
+  <div class="question"><span class="num">22.</span> यंग बंगाल आंदोलन का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">तर्कवाद और सामाजिक सुधार</span></div>
+
+  <div class="question"><span class="num">23.</span> सत्यशोधक समाज की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">ज्योतिबा फुले</span></div>
+
+  <div class="question"><span class="num">24.</span> सत्यशोधक समाज की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1873 ईस्वी</span></div>
+
+  <div class="question"><span class="num">25.</span> सत्यशोधक समाज का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">जाति भेद का उन्मूलन</span></div>
+
+  <div class="question"><span class="num">26.</span> देव समाज की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">शिव नारायण अग्निहोत्री</span></div>
+
+  <div class="question"><span class="num">27.</span> देव समाज का मुख्य सिद्धांत क्या था?<br><span class="arrow">→</span><span class="ans-text">नैतिक और सामाजिक सुधार</span></div>
+
+  <div class="question"><span class="num">28.</span> सामाजिक-धार्मिक सुधार आंदोलनों में महिलाओं की स्थिति पर क्या प्रभाव पड़ा?<br><span class="arrow">→</span><span class="ans-text">स्थिति में सुधार हुआ</span></div>
+
+  <div class="question"><span class="num">29.</span> सामाजिक-धार्मिक सुधार आंदोलनों की एक प्रमुख सीमा क्या थी?<br><span class="arrow">→</span><span class="ans-text">ग्रामीण क्षेत्रों तक सीमित प्रभाव</span></div>
+
+  <div class="question"><span class="num">30.</span> सामाजिक-धार्मिक सुधार आंदोलनों का ऐतिहासिक महत्व किस कारण से है?<br><span class="arrow">→</span><span class="ans-text">आधुनिक भारत की सामाजिक चेतना के विकास के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 21: भारतीय राष्ट्रीय आंदोलन (Indian National Movement) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 21: भारतीय राष्ट्रीय आंदोलन</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारतीय राष्ट्रीय आंदोलन की औपचारिक शुरुआत किस घटना से मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">भारतीय राष्ट्रीय कांग्रेस की स्थापना</span></div>
+
+  <div class="question"><span class="num">2.</span> भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1885 ईस्वी</span></div>
+
+  <div class="question"><span class="num">3.</span> भारतीय राष्ट्रीय कांग्रेस के संस्थापक कौन थे?<br><span class="arrow">→</span><span class="ans-text">ए. ओ. ह्यूम</span></div>
+
+  <div class="question"><span class="num">4.</span> कांग्रेस का पहला अधिवेशन कहाँ आयोजित हुआ था?<br><span class="arrow">→</span><span class="ans-text">बॉम्बे</span></div>
+
+  <div class="question"><span class="num">5.</span> कांग्रेस के पहले अध्यक्ष कौन थे?<br><span class="arrow">→</span><span class="ans-text">डब्ल्यू. सी. बनर्जी</span></div>
+
+  <div class="question"><span class="num">6.</span> भारतीय राष्ट्रीय आंदोलन के उदारवादी नेता कौन थे?<br><span class="arrow">→</span><span class="ans-text">दादाभाई नौरोजी, गोपाल कृष्ण गोखले</span></div>
+
+  <div class="question"><span class="num">7.</span> उदारवादियों की राजनीतिक पद्धति क्या थी?<br><span class="arrow">→</span><span class="ans-text">संवैधानिक आंदोलन</span></div>
+
+  <div class="question"><span class="num">8.</span> उग्र राष्ट्रवादियों के प्रमुख नेता कौन थे?<br><span class="arrow">→</span><span class="ans-text">बाल गंगाधर तिलक</span></div>
+
+  <div class="question"><span class="num">9.</span> उग्र राष्ट्रवादियों का प्रमुख नारा क्या था?<br><span class="arrow">→</span><span class="ans-text">स्वराज मेरा जन्मसिद्ध अधिकार है</span></div>
+
+  <div class="question"><span class="num">10.</span> बंगाल विभाजन किस वर्ष किया गया था?<br><span class="arrow">→</span><span class="ans-text">1905 ईस्वी</span></div>
+
+  <div class="question"><span class="num">11.</span> बंगाल विभाजन किस वायसराय द्वारा किया गया था?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड कर्जन</span></div>
+
+  <div class="question"><span class="num">12.</span> बंगाल विभाजन के विरोध में कौन-सा आंदोलन शुरू हुआ?<br><span class="arrow">→</span><span class="ans-text">स्वदेशी आंदोलन</span></div>
+
+  <div class="question"><span class="num">13.</span> स्वदेशी आंदोलन का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">विदेशी वस्तुओं का बहिष्कार</span></div>
+
+  <div class="question"><span class="num">14.</span> मुस्लिम लीग की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1906 ईस्वी</span></div>
+
+  <div class="question"><span class="num">15.</span> मुस्लिम लीग की स्थापना कहाँ हुई थी?<br><span class="arrow">→</span><span class="ans-text">ढाका</span></div>
+
+  <div class="question"><span class="num">16.</span> होम रूल आंदोलन किसने शुरू किया था?<br><span class="arrow">→</span><span class="ans-text">एनी बेसेंट और बाल गंगाधर तिलक</span></div>
+
+  <div class="question"><span class="num">17.</span> होम रूल आंदोलन किस वर्ष प्रारंभ हुआ था?<br><span class="arrow">→</span><span class="ans-text">1916 ईस्वी</span></div>
+
+  <div class="question"><span class="num">18.</span> लखनऊ समझौता किस वर्ष हुआ था?<br><span class="arrow">→</span><span class="ans-text">1916 ईस्वी</span></div>
+
+  <div class="question"><span class="num">19.</span> लखनऊ समझौता किनके बीच हुआ था?<br><span class="arrow">→</span><span class="ans-text">कांग्रेस और मुस्लिम लीग</span></div>
+
+  <div class="question"><span class="num">20.</span> भारतीय राष्ट्रीय आंदोलन में गांधीजी का आगमन किस वर्ष हुआ?<br><span class="arrow">→</span><span class="ans-text">1915 ईस्वी</span></div>
+
+  <div class="question"><span class="num">21.</span> गांधीजी का पहला आंदोलन भारत में कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">चंपारण सत्याग्रह</span></div>
+
+  <div class="question"><span class="num">22.</span> असहयोग आंदोलन किस वर्ष प्रारंभ हुआ था?<br><span class="arrow">→</span><span class="ans-text">1920 ईस्वी</span></div>
+
+  <div class="question"><span class="num">23.</span> असहयोग आंदोलन को गांधीजी ने क्यों वापस ले लिया था?<br><span class="arrow">→</span><span class="ans-text">चौरी-चौरा कांड के कारण</span></div>
+
+  <div class="question"><span class="num">24.</span> सविनय अवज्ञा आंदोलन की शुरुआत किस घटना से हुई?<br><span class="arrow">→</span><span class="ans-text">दांडी मार्च</span></div>
+
+  <div class="question"><span class="num">25.</span> दांडी मार्च किस वर्ष किया गया था?<br><span class="arrow">→</span><span class="ans-text">1930 ईस्वी</span></div>
+
+  <div class="question"><span class="num">26.</span> भारत छोड़ो आंदोलन किस वर्ष प्रारंभ हुआ था?<br><span class="arrow">→</span><span class="ans-text">1942 ईस्वी</span></div>
+
+  <div class="question"><span class="num">27.</span> भारत छोड़ो आंदोलन का नारा क्या था?<br><span class="arrow">→</span><span class="ans-text">करो या मरो</span></div>
+
+  <div class="question"><span class="num">28.</span> भारतीय राष्ट्रीय आंदोलन के दौरान क्रांतिकारी गतिविधियों का उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश शासन का अंत</span></div>
+
+  <div class="question"><span class="num">29.</span> भारतीय राष्ट्रीय आंदोलन की सबसे बड़ी उपलब्धि क्या थी?<br><span class="arrow">→</span><span class="ans-text">भारत की स्वतंत्रता</span></div>
+
+  <div class="question"><span class="num">30.</span> भारतीय राष्ट्रीय आंदोलन का ऐतिहासिक महत्व किस कारण से है?<br><span class="arrow">→</span><span class="ans-text">राष्ट्रीय एकता और स्वतंत्रता चेतना के विकास के कारण</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 22: स्वतंत्रता एवं विभाजन (1947) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 22: स्वतंत्रता एवं विभाजन (1947)</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत को स्वतंत्रता किस वर्ष प्राप्त हुई थी?<br><span class="arrow">→</span><span class="ans-text">1947 ईस्वी</span></div>
+
+  <div class="question"><span class="num">2.</span> भारत की स्वतंत्रता की तिथि क्या है?<br><span class="arrow">→</span><span class="ans-text">15 अगस्त 1947</span></div>
+
+  <div class="question"><span class="num">3.</span> भारत की स्वतंत्रता के समय ब्रिटेन का प्रधानमंत्री कौन था?<br><span class="arrow">→</span><span class="ans-text">क्लेमेंट एटली</span></div>
+
+  <div class="question"><span class="num">4.</span> भारत के अंतिम वायसराय कौन थे?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड माउंटबेटन</span></div>
+
+  <div class="question"><span class="num">5.</span> भारत के प्रथम गवर्नर-जनरल कौन बने?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड माउंटबेटन</span></div>
+
+  <div class="question"><span class="num">6.</span> भारत का विभाजन किस योजना के अंतर्गत हुआ था?<br><span class="arrow">→</span><span class="ans-text">माउंटबेटन योजना</span></div>
+
+  <div class="question"><span class="num">7.</span> माउंटबेटन योजना की घोषणा कब की गई थी?<br><span class="arrow">→</span><span class="ans-text">3 जून 1947</span></div>
+
+  <div class="question"><span class="num">8.</span> भारत विभाजन के परिणामस्वरूप कौन-से दो देश बने?<br><span class="arrow">→</span><span class="ans-text">भारत और पाकिस्तान</span></div>
+
+  <div class="question"><span class="num">9.</span> पाकिस्तान के प्रथम गवर्नर-जनरल कौन बने?<br><span class="arrow">→</span><span class="ans-text">मुहम्मद अली जिन्ना</span></div>
+
+  <div class="question"><span class="num">10.</span> भारत विभाजन का मुख्य आधार क्या था?<br><span class="arrow">→</span><span class="ans-text">धार्मिक आधार</span></div>
+
+  <div class="question"><span class="num">11.</span> भारत और पाकिस्तान की सीमा रेखा किसने निर्धारित की थी?<br><span class="arrow">→</span><span class="ans-text">सर सिरिल रेडक्लिफ</span></div>
+
+  <div class="question"><span class="num">12.</span> सीमा निर्धारण आयोग को किस नाम से जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">रेडक्लिफ आयोग</span></div>
+
+  <div class="question"><span class="num">13.</span> भारत की स्वतंत्रता के समय भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष कौन थे?<br><span class="arrow">→</span><span class="ans-text">आचार्य जे. बी. कृपलानी</span></div>
+
+  <div class="question"><span class="num">14.</span> स्वतंत्र भारत के प्रथम प्रधानमंत्री कौन बने?<br><span class="arrow">→</span><span class="ans-text">जवाहरलाल नेहरू</span></div>
+
+  <div class="question"><span class="num">15.</span> पाकिस्तान के निर्माण की मांग किस सिद्धांत पर आधारित थी?<br><span class="arrow">→</span><span class="ans-text">द्वि-राष्ट्र सिद्धांत</span></div>
+
+  <div class="question"><span class="num">16.</span> द्वि-राष्ट्र सिद्धांत का समर्थन किस संगठन ने किया था?<br><span class="arrow">→</span><span class="ans-text">मुस्लिम लीग</span></div>
+
+  <div class="question"><span class="num">17.</span> भारत विभाजन के समय पंजाब और बंगाल का क्या हुआ?<br><span class="arrow">→</span><span class="ans-text">दोनों का विभाजन हुआ</span></div>
+
+  <div class="question"><span class="num">18.</span> भारत विभाजन के समय सबसे अधिक हिंसा किस क्षेत्र में हुई?<br><span class="arrow">→</span><span class="ans-text">पंजाब</span></div>
+
+  <div class="question"><span class="num">19.</span> भारत विभाजन के बाद रियासतों के एकीकरण का कार्य किसने किया?<br><span class="arrow">→</span><span class="ans-text">सरदार वल्लभभाई पटेल</span></div>
+
+  <div class="question"><span class="num">20.</span> रियासतों के एकीकरण में प्रमुख भूमिका निभाने वाले अधिकारी कौन थे?<br><span class="arrow">→</span><span class="ans-text">वी. पी. मेनन</span></div>
+
+  <div class="question"><span class="num">21.</span> भारत विभाजन के परिणामस्वरूप कितने लोग विस्थापित हुए थे (लगभग)?<br><span class="arrow">→</span><span class="ans-text">करीब 1.5 करोड़</span></div>
+
+  <div class="question"><span class="num">22.</span> भारत विभाजन के समय कितने लोगों की मृत्यु हुई (अनुमानित)?<br><span class="arrow">→</span><span class="ans-text">लगभग 10 लाख</span></div>
+
+  <div class="question"><span class="num">23.</span> भारत स्वतंत्रता अधिनियम किस वर्ष पारित किया गया था?<br><span class="arrow">→</span><span class="ans-text">1947 ईस्वी</span></div>
+
+  <div class="question"><span class="num">24.</span> भारत स्वतंत्रता अधिनियम किस संसद द्वारा पारित किया गया था?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश संसद</span></div>
+
+  <div class="question"><span class="num">25.</span> भारत स्वतंत्रता अधिनियम 1947 के अंतर्गत क्या प्रावधान किया गया?<br><span class="arrow">→</span><span class="ans-text">भारत और पाकिस्तान का गठन</span></div>
+
+  <div class="question"><span class="num">26.</span> स्वतंत्रता के समय भारत के अंतिम गवर्नर-जनरल और पहले वायसराय कौन थे?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड माउंटबेटन</span></div>
+
+  <div class="question"><span class="num">27.</span> भारत विभाजन का सबसे बड़ा दुष्परिणाम क्या था?<br><span class="arrow">→</span><span class="ans-text">सांप्रदायिक हिंसा</span></div>
+
+  <div class="question"><span class="num">28.</span> भारत विभाजन का सबसे बड़ा राजनीतिक परिणाम क्या रहा?<br><span class="arrow">→</span><span class="ans-text">दो स्वतंत्र राष्ट्रों का निर्माण</span></div>
+
+  <div class="question"><span class="num">29.</span> स्वतंत्र भारत के सामने सबसे बड़ी तत्कालीन चुनौती क्या थी?<br><span class="arrow">→</span><span class="ans-text">रियासतों का एकीकरण</span></div>
+
+  <div class="question"><span class="num">30.</span> स्वतंत्रता और विभाजन का ऐतिहासिक महत्व किस कारण से है?<br><span class="arrow">→</span><span class="ans-text">औपनिवेशिक शासन का अंत और स्वतंत्र भारत का उदय</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 23: विश्व इतिहास (World History – संक्षेप) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 23: विश्व इतिहास (संक्षेप)</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> विश्व इतिहास को सामान्यतः कितने भागों में विभाजित किया जाता है?<br><span class="arrow">→</span><span class="ans-text">तीन – प्राचीन, मध्य और आधुनिक</span></div>
+
+  <div class="question"><span class="num">2.</span> विश्व की सबसे प्राचीन सभ्यता कौन-सी मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">मेसोपोटामिया सभ्यता</span></div>
+
+  <div class="question"><span class="num">3.</span> नील नदी के तट पर विकसित सभ्यता कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">मिस्र सभ्यता</span></div>
+
+  <div class="question"><span class="num">4.</span> यूनानी सभ्यता का सबसे प्रसिद्ध नगर-राज्य कौन था?<br><span class="arrow">→</span><span class="ans-text">एथेंस</span></div>
+
+  <div class="question"><span class="num">5.</span> लोकतंत्र की जन्मभूमि किसे कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">यूनान</span></div>
+
+  <div class="question"><span class="num">6.</span> रोमन सभ्यता किस महाद्वीप में विकसित हुई थी?<br><span class="arrow">→</span><span class="ans-text">यूरोप</span></div>
+
+  <div class="question"><span class="num">7.</span> मध्यकालीन यूरोप में सामंती व्यवस्था को क्या कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">फ्यूडलिज़्म</span></div>
+
+  <div class="question"><span class="num">8.</span> ईसाई धर्म का उदय किस देश में हुआ?<br><span class="arrow">→</span><span class="ans-text">फिलिस्तीन</span></div>
+
+  <div class="question"><span class="num">9.</span> इस्लाम धर्म के संस्थापक कौन थे?<br><span class="arrow">→</span><span class="ans-text">हज़रत मुहम्मद साहब</span></div>
+
+  <div class="question"><span class="num">10.</span> पुनर्जागरण (Renaissance) का प्रारंभ किस देश से हुआ?<br><span class="arrow">→</span><span class="ans-text">इटली</span></div>
+
+  <div class="question"><span class="num">11.</span> पुनर्जागरण का संबंध किससे था?<br><span class="arrow">→</span><span class="ans-text">कला, साहित्य और विज्ञान से</span></div>
+
+  <div class="question"><span class="num">12.</span> आधुनिक युग की शुरुआत का प्रतीक किसे माना जाता है?<br><span class="arrow">→</span><span class="ans-text">पुनर्जागरण</span></div>
+
+  <div class="question"><span class="num">13.</span> औद्योगिक क्रांति की शुरुआत किस देश से हुई?<br><span class="arrow">→</span><span class="ans-text">इंग्लैंड</span></div>
+
+  <div class="question"><span class="num">14.</span> औद्योगिक क्रांति का प्रमुख प्रभाव क्या था?<br><span class="arrow">→</span><span class="ans-text">मशीनों का प्रयोग</span></div>
+
+  <div class="question"><span class="num">15.</span> फ्रांसीसी क्रांति किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1789 ईस्वी</span></div>
+
+  <div class="question"><span class="num">16.</span> फ्रांसीसी क्रांति का प्रमुख नारा क्या था?<br><span class="arrow">→</span><span class="ans-text">स्वतंत्रता, समानता, बंधुत्व</span></div>
+
+  <div class="question"><span class="num">17.</span> अमेरिकी स्वतंत्रता संग्राम किस वर्ष हुआ था?<br><span class="arrow">→</span><span class="ans-text">1776 ईस्वी</span></div>
+
+  <div class="question"><span class="num">18.</span> अमेरिकी स्वतंत्रता संग्राम का परिणाम क्या था?<br><span class="arrow">→</span><span class="ans-text">संयुक्त राज्य अमेरिका का गठन</span></div>
+
+  <div class="question"><span class="num">19.</span> प्रथम विश्व युद्ध किस वर्ष प्रारंभ हुआ था?<br><span class="arrow">→</span><span class="ans-text">1914 ईस्वी</span></div>
+
+  <div class="question"><span class="num">20.</span> प्रथम विश्व युद्ध का तात्कालिक कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">आर्कड्यूक फ्रांज फर्डिनेंड की हत्या</span></div>
+
+  <div class="question"><span class="num">21.</span> रूसी क्रांति किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1917 ईस्वी</span></div>
+
+  <div class="question"><span class="num">22.</span> रूसी क्रांति का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">लेनिन</span></div>
+
+  <div class="question"><span class="num">23.</span> द्वितीय विश्व युद्ध किस वर्ष प्रारंभ हुआ था?<br><span class="arrow">→</span><span class="ans-text">1939 ईस्वी</span></div>
+
+  <div class="question"><span class="num">24.</span> द्वितीय विश्व युद्ध का तात्कालिक कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">पोलैंड पर जर्मनी का आक्रमण</span></div>
+
+  <div class="question"><span class="num">25.</span> संयुक्त राष्ट्र संघ (UNO) की स्थापना कब हुई?<br><span class="arrow">→</span><span class="ans-text">1945 ईस्वी</span></div>
+
+  <div class="question"><span class="num">26.</span> संयुक्त राष्ट्र संघ का मुख्यालय कहाँ स्थित है?<br><span class="arrow">→</span><span class="ans-text">न्यूयॉर्क</span></div>
+
+  <div class="question"><span class="num">27.</span> शीत युद्ध किन दो गुटों के बीच हुआ?<br><span class="arrow">→</span><span class="ans-text">अमेरिका और सोवियत संघ</span></div>
+
+  <div class="question"><span class="num">28.</span> बर्लिन दीवार का पतन किस वर्ष हुआ था?<br><span class="arrow">→</span><span class="ans-text">1989 ईस्वी</span></div>
+
+  <div class="question"><span class="num">29.</span> सोवियत संघ का विघटन किस वर्ष हुआ था?<br><span class="arrow">→</span><span class="ans-text">1991 ईस्वी</span></div>
+
+  <div class="question"><span class="num">30.</span> विश्व इतिहास के अध्ययन का प्रमुख उद्देश्य क्या है?<br><span class="arrow">→</span><span class="ans-text">वैश्विक घटनाओं की समझ विकसित करना</span></div>
+
+</div>
+
+
+<!-- Topic 24: कला एवं संस्कृति (Art & Culture of India) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 24: कला एवं संस्कृति</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारतीय कला एवं संस्कृति का सर्वप्राचीन प्रमाण किस सभ्यता से मिलता है?<br><span class="arrow">→</span><span class="ans-text">सिंधु घाटी सभ्यता</span></div>
+
+  <div class="question"><span class="num">2.</span> सिंधु घाटी सभ्यता की प्रसिद्ध कांस्य प्रतिमा कौन-सी है?<br><span class="arrow">→</span><span class="ans-text">नृत्य करती बालिका</span></div>
+
+  <div class="question"><span class="num">3.</span> मौर्य काल की प्रसिद्ध कला शैली कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">स्तंभ कला</span></div>
+
+  <div class="question"><span class="num">4.</span> अशोक के स्तंभों पर प्रयुक्त लिपि कौन-सी थी?<br><span class="arrow">→</span><span class="ans-text">ब्राह्मी</span></div>
+
+  <div class="question"><span class="num">5.</span> गुप्त काल को भारतीय कला का कौन-सा युग कहा जाता है?<br><span class="arrow">→</span><span class="ans-text">स्वर्ण युग</span></div>
+
+  <div class="question"><span class="num">6.</span> अजंता की गुफाएँ किसके लिए प्रसिद्ध हैं?<br><span class="arrow">→</span><span class="ans-text">भित्ति चित्रकला</span></div>
+
+  <div class="question"><span class="num">7.</span> एलोरा की गुफाओं में किस धर्म से संबंधित स्थापत्य मिलता है?<br><span class="arrow">→</span><span class="ans-text">हिंदू, बौद्ध और जैन</span></div>
+
+  <div class="question"><span class="num">8.</span> कैलाश मंदिर किस गुफा समूह में स्थित है?<br><span class="arrow">→</span><span class="ans-text">एलोरा</span></div>
+
+  <div class="question"><span class="num">9.</span> नागर शैली का विकास मुख्यतः किस क्षेत्र में हुआ?<br><span class="arrow">→</span><span class="ans-text">उत्तर भारत</span></div>
+
+  <div class="question"><span class="num">10.</span> द्रविड़ शैली का विकास मुख्यतः किस क्षेत्र में हुआ?<br><span class="arrow">→</span><span class="ans-text">दक्षिण भारत</span></div>
+
+  <div class="question"><span class="num">11.</span> वेसर शैली किसकी मिश्रित शैली है?<br><span class="arrow">→</span><span class="ans-text">नागर और द्रविड़</span></div>
+
+  <div class="question"><span class="num">12.</span> खजुराहो के मंदिर किस राज्य में स्थित हैं?<br><span class="arrow">→</span><span class="ans-text">मध्य प्रदेश</span></div>
+
+  <div class="question"><span class="num">13.</span> खजुराहो के मंदिर किस वंश द्वारा बनवाए गए थे?<br><span class="arrow">→</span><span class="ans-text">चंदेल वंश</span></div>
+
+  <div class="question"><span class="num">14.</span> बृहदेश्वर मंदिर कहाँ स्थित है?<br><span class="arrow">→</span><span class="ans-text">तंजावुर</span></div>
+
+  <div class="question"><span class="num">15.</span> बृहदेश्वर मंदिर का निर्माण किसने करवाया था?<br><span class="arrow">→</span><span class="ans-text">राजराज चोल</span></div>
+
+  <div class="question"><span class="num">16.</span> मुगल स्थापत्य की सर्वोत्तम कृति कौन-सी मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">ताजमहल</span></div>
+
+  <div class="question"><span class="num">17.</span> ताजमहल का निर्माण किसने करवाया था?<br><span class="arrow">→</span><span class="ans-text">शाहजहाँ</span></div>
+
+  <div class="question"><span class="num">18.</span> मुगल चित्रकला की शुरुआत किसके समय हुई?<br><span class="arrow">→</span><span class="ans-text">अकबर</span></div>
+
+  <div class="question"><span class="num">19.</span> राजपूत चित्रकला की प्रमुख शैली कौन-सी है?<br><span class="arrow">→</span><span class="ans-text">मेवाड़ शैली</span></div>
+
+  <div class="question"><span class="num">20.</span> पहाड़ी चित्रकला का संबंध किस क्षेत्र से है?<br><span class="arrow">→</span><span class="ans-text">हिमाचल प्रदेश</span></div>
+
+  <div class="question"><span class="num">21.</span> भरतनाट्यम किस राज्य का शास्त्रीय नृत्य है?<br><span class="arrow">→</span><span class="ans-text">तमिलनाडु</span></div>
+
+  <div class="question"><span class="num">22.</span> कथक नृत्य का उद्गम किस क्षेत्र से माना जाता है?<br><span class="arrow">→</span><span class="ans-text">उत्तर भारत</span></div>
+
+  <div class="question"><span class="num">23.</span> कथकली किस राज्य का नृत्य है?<br><span class="arrow">→</span><span class="ans-text">केरल</span></div>
+
+  <div class="question"><span class="num">24.</span> ओडिसी नृत्य किस राज्य से संबंधित है?<br><span class="arrow">→</span><span class="ans-text">ओडिशा</span></div>
+
+  <div class="question"><span class="num">25.</span> हिंदुस्तानी शास्त्रीय संगीत का प्रमुख वाद्य कौन-सा है?<br><span class="arrow">→</span><span class="ans-text">सितार</span></div>
+
+  <div class="question"><span class="num">26.</span> कर्नाटक संगीत किस क्षेत्र में प्रचलित है?<br><span class="arrow">→</span><span class="ans-text">दक्षिण भारत</span></div>
+
+  <div class="question"><span class="num">27.</span> भारतीय साहित्य की सबसे प्राचीन भाषा कौन-सी है?<br><span class="arrow">→</span><span class="ans-text">संस्कृत</span></div>
+
+  <div class="question"><span class="num">28.</span> वेदों की संख्या कितनी है?<br><span class="arrow">→</span><span class="ans-text">चार</span></div>
+
+  <div class="question"><span class="num">29.</span> भारतीय संस्कृति की निरंतरता का प्रमुख कारण क्या है?<br><span class="arrow">→</span><span class="ans-text">परंपरा और सहिष्णुता</span></div>
+
+  <div class="question"><span class="num">30.</span> भारतीय कला एवं संस्कृति में ‘नागर शैली’ किससे संबंधित है?<br><span class="arrow">→</span><span class="ans-text">उत्तर भारत के मंदिर स्थापत्य से</span></div>
+
+</div>
+ 
+</div>
+<!-- Topic 25: क्रांतिकारी आंदोलन (Revolutionary Movement in India) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 25: क्रांतिकारी आंदोलन</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारतीय राष्ट्रीय आंदोलन में क्रांतिकारी आंदोलन का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश शासन का सशस्त्र विरोध</span></div>
+
+  <div class="question"><span class="num">2.</span> भारत के प्रारंभिक क्रांतिकारियों में से एक कौन थे?<br><span class="arrow">→</span><span class="ans-text">वासुदेव बलवंत फड़के</span></div>
+
+  <div class="question"><span class="num">3.</span> वासुदेव बलवंत फड़के किस क्षेत्र से संबंधित थे?<br><span class="arrow">→</span><span class="ans-text">महाराष्ट्र</span></div>
+
+  <div class="question"><span class="num">4.</span> अनुषीलन समिति की स्थापना कहाँ हुई थी?<br><span class="arrow">→</span><span class="ans-text">बंगाल</span></div>
+
+  <div class="question"><span class="num">5.</span> युगांतर दल की स्थापना किसने की थी?<br><span class="arrow">→</span><span class="ans-text">बरिंद्र कुमार घोष</span></div>
+
+  <div class="question"><span class="num">6.</span> गदर पार्टी की स्थापना कहाँ हुई थी?<br><span class="arrow">→</span><span class="ans-text">अमेरिका (सैन फ्रांसिस्को)</span></div>
+
+  <div class="question"><span class="num">7.</span> गदर पार्टी की स्थापना किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1913 ईस्वी</span></div>
+
+  <div class="question"><span class="num">8.</span> गदर पार्टी के प्रमुख नेता कौन थे?<br><span class="arrow">→</span><span class="ans-text">लाला हरदयाल</span></div>
+
+  <div class="question"><span class="num">9.</span> होमरूल आंदोलन के समानांतर क्रांतिकारी गतिविधियाँ किस काल में तेज हुईं?<br><span class="arrow">→</span><span class="ans-text">प्रथम विश्व युद्ध के दौरान</span></div>
+
+  <div class="question"><span class="num">10.</span> काकोरी कांड किस वर्ष हुआ था?<br><span class="arrow">→</span><span class="ans-text">1925 ईस्वी</span></div>
+
+  <div class="question"><span class="num">11.</span> काकोरी कांड का उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">सरकारी धन प्राप्त करना</span></div>
+
+  <div class="question"><span class="num">12.</span> काकोरी कांड का नेतृत्व किसने किया था?<br><span class="arrow">→</span><span class="ans-text">रामप्रसाद बिस्मिल</span></div>
+
+  <div class="question"><span class="num">13.</span> हिंदुस्तान रिपब्लिकन एसोसिएशन (HRA) की स्थापना कब हुई थी?<br><span class="arrow">→</span><span class="ans-text">1924 ईस्वी</span></div>
+
+  <div class="question"><span class="num">14.</span> HRA का पूर्ण नाम क्या था?<br><span class="arrow">→</span><span class="ans-text">हिंदुस्तान रिपब्लिकन एसोसिएशन</span></div>
+
+  <div class="question"><span class="num">15.</span> HRA का नाम बदलकर HSRA कब किया गया?<br><span class="arrow">→</span><span class="ans-text">1928 ईस्वी</span></div>
+
+  <div class="question"><span class="num">16.</span> HSRA का पूरा नाम क्या था?<br><span class="arrow">→</span><span class="ans-text">हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन</span></div>
+
+  <div class="question"><span class="num">17.</span> भगत सिंह किस क्रांतिकारी संगठन से जुड़े थे?<br><span class="arrow">→</span><span class="ans-text">HSRA</span></div>
+
+  <div class="question"><span class="num">18.</span> केंद्रीय विधान सभा में बम किसने फेंका था?<br><span class="arrow">→</span><span class="ans-text">भगत सिंह और बटुकेश्वर दत्त</span></div>
+
+  <div class="question"><span class="num">19.</span> केंद्रीय विधान सभा में बम कांड किस वर्ष हुआ था?<br><span class="arrow">→</span><span class="ans-text">1929 ईस्वी</span></div>
+
+  <div class="question"><span class="num">20.</span> सांडर्स की हत्या किसने की थी?<br><span class="arrow">→</span><span class="ans-text">भगत सिंह और राजगुरु</span></div>
+
+  <div class="question"><span class="num">21.</span> सांडर्स की हत्या किस वर्ष हुई थी?<br><span class="arrow">→</span><span class="ans-text">1928 ईस्वी</span></div>
+
+  <div class="question"><span class="num">22.</span> आज़ाद हिंद फौज (INA) का गठन किसने किया था?<br><span class="arrow">→</span><span class="ans-text">सुभाष चंद्र बोस</span></div>
+
+  <div class="question"><span class="num">23.</span> आज़ाद हिंद फौज का नारा क्या था?<br><span class="arrow">→</span><span class="ans-text">दिल्ली चलो</span></div>
+
+  <div class="question"><span class="num">24.</span> आज़ाद हिंद सरकार की स्थापना कब की गई थी?<br><span class="arrow">→</span><span class="ans-text">1943 ईस्वी</span></div>
+
+  <div class="question"><span class="num">25.</span> आज़ाद हिंद सरकार का मुख्यालय कहाँ था?<br><span class="arrow">→</span><span class="ans-text">सिंगापुर</span></div>
+
+  <div class="question"><span class="num">26.</span> आज़ाद हिंद फौज में महिला रेजिमेंट का नाम क्या था?<br><span class="arrow">→</span><span class="ans-text">रानी झांसी रेजिमेंट</span></div>
+
+  <div class="question"><span class="num">27.</span> काकोरी कांड के बाद किस क्रांतिकारी को फांसी दी गई थी?<br><span class="arrow">→</span><span class="ans-text">रामप्रसाद बिस्मिल</span></div>
+
+  <div class="question"><span class="num">28.</span> भगत सिंह, राजगुरु और सुखदेव को फांसी कब दी गई थी?<br><span class="arrow">→</span><span class="ans-text">23 मार्च 1931</span></div>
+
+  <div class="question"><span class="num">29.</span> क्रांतिकारी आंदोलन की सबसे बड़ी सीमा क्या थी?<br><span class="arrow">→</span><span class="ans-text">जन-समर्थन की कमी</span></div>
+
+  <div class="question"><span class="num">30.</span> क्रांतिकारी आंदोलन का भारतीय स्वतंत्रता संग्राम में महत्व क्या था?<br><span class="arrow">→</span><span class="ans-text">बलिदान और राष्ट्रवादी चेतना का प्रसार</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 26: संवैधानिक विकास (1773–1935) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 26: संवैधानिक विकास (1773–1935)</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत में संवैधानिक विकास की शुरुआत किस अधिनियम से मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">रेगुलेटिंग एक्ट, 1773</span></div>
+
+  <div class="question"><span class="num">2.</span> रेगुलेटिंग एक्ट 1773 का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">ईस्ट इंडिया कंपनी पर संसदीय नियंत्रण</span></div>
+
+  <div class="question"><span class="num">3.</span> रेगुलेटिंग एक्ट 1773 के तहत भारत का पहला गवर्नर-जनरल कौन बना?<br><span class="arrow">→</span><span class="ans-text">वारेन हेस्टिंग्स</span></div>
+
+  <div class="question"><span class="num">4.</span> पिट्स इंडिया एक्ट 1784 का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश सरकार का नियंत्रण स्थापित करना</span></div>
+
+  <div class="question"><span class="num">5.</span> पिट्स इंडिया एक्ट 1784 के तहत कौन-सा निकाय स्थापित किया गया?<br><span class="arrow">→</span><span class="ans-text">बोर्ड ऑफ कंट्रोल</span></div>
+
+  <div class="question"><span class="num">6.</span> चार्टर एक्ट 1813 की प्रमुख विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">कंपनी के व्यापारिक एकाधिकार की समाप्ति</span></div>
+
+  <div class="question"><span class="num">7.</span> चार्टर एक्ट 1813 में किस क्षेत्र के लिए धन का प्रावधान किया गया?<br><span class="arrow">→</span><span class="ans-text">शिक्षा</span></div>
+
+  <div class="question"><span class="num">8.</span> चार्टर एक्ट 1833 की प्रमुख उपलब्धि क्या थी?<br><span class="arrow">→</span><span class="ans-text">कंपनी के व्यापारिक कार्यों का अंत</span></div>
+
+  <div class="question"><span class="num">9.</span> चार्टर एक्ट 1833 के तहत भारत का पहला गवर्नर-जनरल कौन बना?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड विलियम बेंटिक</span></div>
+
+  <div class="question"><span class="num">10.</span> चार्टर एक्ट 1833 द्वारा किस पद का सृजन किया गया?<br><span class="arrow">→</span><span class="ans-text">कानून सदस्य</span></div>
+
+  <div class="question"><span class="num">11.</span> चार्टर एक्ट 1853 की प्रमुख विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">विधायी और कार्यकारी कार्यों का पृथक्करण</span></div>
+
+  <div class="question"><span class="num">12.</span> भारत में सिविल सेवा परीक्षा की शुरुआत किस अधिनियम से हुई?<br><span class="arrow">→</span><span class="ans-text">चार्टर एक्ट 1853</span></div>
+
+  <div class="question"><span class="num">13.</span> भारत शासन अधिनियम 1858 का मुख्य प्रावधान क्या था?<br><span class="arrow">→</span><span class="ans-text">कंपनी शासन का अंत</span></div>
+
+  <div class="question"><span class="num">14.</span> भारत शासन अधिनियम 1858 के बाद भारत का शासन किसे सौंपा गया?<br><span class="arrow">→</span><span class="ans-text">ब्रिटिश क्राउन</span></div>
+
+  <div class="question"><span class="num">15.</span> भारत शासन अधिनियम 1861 की प्रमुख विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">विधायी परिषदों की स्थापना</span></div>
+
+  <div class="question"><span class="num">16.</span> भारतीय परिषद अधिनियम 1892 का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">विधायी परिषदों का विस्तार</span></div>
+
+  <div class="question"><span class="num">17.</span> मॉर्ले–मिंटो सुधार किस अधिनियम से संबंधित हैं?<br><span class="arrow">→</span><span class="ans-text">भारतीय परिषद अधिनियम, 1909</span></div>
+
+  <div class="question"><span class="num">18.</span> भारतीय परिषद अधिनियम 1909 की प्रमुख विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">पृथक निर्वाचन प्रणाली</span></div>
+
+  <div class="question"><span class="num">19.</span> मोंटेग्यू–चेम्सफोर्ड सुधार किस अधिनियम से संबंधित हैं?<br><span class="arrow">→</span><span class="ans-text">भारत शासन अधिनियम, 1919</span></div>
+
+  <div class="question"><span class="num">20.</span> भारत शासन अधिनियम 1919 की प्रमुख विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">द्वैध शासन प्रणाली</span></div>
+
+  <div class="question"><span class="num">21.</span> साइमन कमीशन भारत कब आया था?<br><span class="arrow">→</span><span class="ans-text">1928 ईस्वी</span></div>
+
+  <div class="question"><span class="num">22.</span> साइमन कमीशन का बहिष्कार क्यों किया गया था?<br><span class="arrow">→</span><span class="ans-text">भारतीय प्रतिनिधि न होने के कारण</span></div>
+
+  <div class="question"><span class="num">23.</span> नेहरू रिपोर्ट किस वर्ष प्रस्तुत की गई थी?<br><span class="arrow">→</span><span class="ans-text">1928 ईस्वी</span></div>
+
+  <div class="question"><span class="num">24.</span> नेहरू रिपोर्ट का संबंध किससे था?<br><span class="arrow">→</span><span class="ans-text">संविधान निर्माण</span></div>
+
+  <div class="question"><span class="num">25.</span> गोलमेज सम्मेलन कितनी बार आयोजित हुए थे?<br><span class="arrow">→</span><span class="ans-text">तीन बार</span></div>
+
+  <div class="question"><span class="num">26.</span> भारत शासन अधिनियम 1935 की प्रमुख विशेषता क्या थी?<br><span class="arrow">→</span><span class="ans-text">संघीय व्यवस्था का प्रावधान</span></div>
+
+  <div class="question"><span class="num">27.</span> भारत शासन अधिनियम 1935 के अंतर्गत किस प्रणाली को लागू किया गया?<br><span class="arrow">→</span><span class="ans-text">प्रांतीय स्वायत्तता</span></div>
+
+  <div class="question"><span class="num">28.</span> भारत शासन अधिनियम 1935 के अंतर्गत किसे मताधिकार मिला?<br><span class="arrow">→</span><span class="ans-text">सीमित वर्ग को</span></div>
+
+  <div class="question"><span class="num">29.</span> भारत शासन अधिनियम 1935 के आधार पर कौन-सा संविधान बना?<br><span class="arrow">→</span><span class="ans-text">भारतीय संविधान</span></div>
+
+  <div class="question"><span class="num">30.</span> संवैधानिक विकास (1773–1935) का ऐतिहासिक महत्व क्या है?<br><span class="arrow">→</span><span class="ans-text">आधुनिक भारतीय शासन प्रणाली की नींव</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 27: विदेशी यात्री (Foreign Travellers in India) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 27: विदेशी यात्री</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत आने वाला पहला यूनानी यात्री कौन था?<br><span class="arrow">→</span><span class="ans-text">मेगास्थनीज</span></div>
+
+  <div class="question"><span class="num">2.</span> मेगास्थनीज किस शासक के दरबार में आया था?<br><span class="arrow">→</span><span class="ans-text">चंद्रगुप्त मौर्य</span></div>
+
+  <div class="question"><span class="num">3.</span> मेगास्थनीज द्वारा रचित पुस्तक का नाम क्या है?<br><span class="arrow">→</span><span class="ans-text">इंडिका</span></div>
+
+  <div class="question"><span class="num">4.</span> भारत आने वाला चीनी यात्री फाह्यान किस काल में आया था?<br><span class="arrow">→</span><span class="ans-text">गुप्त काल</span></div>
+
+  <div class="question"><span class="num">5.</span> फाह्यान किस गुप्त शासक के समय भारत आया था?<br><span class="arrow">→</span><span class="ans-text">चंद्रगुप्त द्वितीय</span></div>
+
+  <div class="question"><span class="num">6.</span> फाह्यान ने भारत की किस बात की विशेष प्रशंसा की थी?<br><span class="arrow">→</span><span class="ans-text">शांति व्यवस्था और न्याय प्रणाली</span></div>
+
+  <div class="question"><span class="num">7.</span> भारत आने वाला प्रसिद्ध चीनी यात्री ह्वेनसांग किस काल में आया था?<br><span class="arrow">→</span><span class="ans-text">हर्षवर्धन के समय</span></div>
+
+  <div class="question"><span class="num">8.</span> ह्वेनसांग ने भारत की यात्रा कितने वर्षों तक की थी?<br><span class="arrow">→</span><span class="ans-text">लगभग 15 वर्ष</span></div>
+
+  <div class="question"><span class="num">9.</span> ह्वेनसांग द्वारा रचित ग्रंथ का नाम क्या है?<br><span class="arrow">→</span><span class="ans-text">सी-यू-की</span></div>
+
+  <div class="question"><span class="num">10.</span> ह्वेनसांग किस विश्वविद्यालय का विवरण देता है?<br><span class="arrow">→</span><span class="ans-text">नालंदा विश्वविद्यालय</span></div>
+
+  <div class="question"><span class="num">11.</span> भारत आने वाला चीनी यात्री इत्सिंग किस काल में आया था?<br><span class="arrow">→</span><span class="ans-text">हर्षोत्तर काल</span></div>
+
+  <div class="question"><span class="num">12.</span> इत्सिंग ने भारत में मुख्यतः किस विषय का अध्ययन किया था?<br><span class="arrow">→</span><span class="ans-text">बौद्ध धर्म</span></div>
+
+  <div class="question"><span class="num">13.</span> भारत आने वाला अरबी यात्री अल-बरूनी किस शासक के समय आया था?<br><span class="arrow">→</span><span class="ans-text">महमूद गजनवी</span></div>
+
+  <div class="question"><span class="num">14.</span> अल-बरूनी द्वारा रचित पुस्तक का नाम क्या है?<br><span class="arrow">→</span><span class="ans-text">किताब-उल-हिंद</span></div>
+
+  <div class="question"><span class="num">15.</span> अल-बरूनी ने भारत के किस पक्ष का गहन अध्ययन किया?<br><span class="arrow">→</span><span class="ans-text">धर्म, समाज और विज्ञान</span></div>
+
+  <div class="question"><span class="num">16.</span> भारत आने वाला प्रसिद्ध मोरक्को यात्री कौन था?<br><span class="arrow">→</span><span class="ans-text">इब्न बतूता</span></div>
+
+  <div class="question"><span class="num">17.</span> इब्न बतूता किस सुल्तान के समय भारत आया था?<br><span class="arrow">→</span><span class="ans-text">मोहम्मद बिन तुगलक</span></div>
+
+  <div class="question"><span class="num">18.</span> इब्न बतूता द्वारा रचित यात्रा-वृत्तांत का नाम क्या है?<br><span class="arrow">→</span><span class="ans-text">रिहला</span></div>
+
+  <div class="question"><span class="num">19.</span> इब्न बतूता को भारत में किस पद पर नियुक्त किया गया था?<br><span class="arrow">→</span><span class="ans-text">काजी</span></div>
+
+  <div class="question"><span class="num">20.</span> भारत आने वाला फारसी यात्री अब्दुर रज्जाक किस काल में आया था?<br><span class="arrow">→</span><span class="ans-text">विजयनगर काल</span></div>
+
+  <div class="question"><span class="num">21.</span> अब्दुर रज्जाक ने किस विजयनगर शासक के शासन का वर्णन किया है?<br><span class="arrow">→</span><span class="ans-text">देवराय द्वितीय</span></div>
+
+  <div class="question"><span class="num">22.</span> भारत आने वाला इतालवी यात्री निकोलो कोंटी किस काल में आया था?<br><span class="arrow">→</span><span class="ans-text">विजयनगर काल</span></div>
+
+  <div class="question"><span class="num">23.</span> निकोलो कोंटी ने भारत के किस क्षेत्र का वर्णन किया था?<br><span class="arrow">→</span><span class="ans-text">दक्षिण भारत</span></div>
+
+  <div class="question"><span class="num">24.</span> भारत आने वाला फ्रांसीसी यात्री फ्रांसिस बर्नियर किसके समय आया था?<br><span class="arrow">→</span><span class="ans-text">औरंगज़ेब</span></div>
+
+  <div class="question"><span class="num">25.</span> बर्नियर ने भारत की किस व्यवस्था की आलोचना की थी?<br><span class="arrow">→</span><span class="ans-text">भूमि व्यवस्था</span></div>
+
+  <div class="question"><span class="num">26.</span> भारत आने वाला अंग्रेज यात्री थॉमस रो किसके दरबार में आया था?<br><span class="arrow">→</span><span class="ans-text">जहाँगीर</span></div>
+
+  <div class="question"><span class="num">27.</span> थॉमस रो किस देश का राजदूत था?<br><span class="arrow">→</span><span class="ans-text">इंग्लैंड</span></div>
+
+  <div class="question"><span class="num">28.</span> विदेशी यात्रियों के विवरण का इतिहास अध्ययन में क्या महत्व है?<br><span class="arrow">→</span><span class="ans-text">समकालीन सामाजिक-आर्थिक जानकारी</span></div>
+
+  <div class="question"><span class="num">29.</span> विदेशी यात्रियों के विवरण की एक सीमा क्या है?<br><span class="arrow">→</span><span class="ans-text">व्यक्तिगत दृष्टिकोण</span></div>
+
+  <div class="question"><span class="num">30.</span> विदेशी यात्रियों के वर्णन से भारतीय इतिहास में किस बात की पुष्टि होती है?<br><span class="arrow">→</span><span class="ans-text">भारत की समृद्ध संस्कृति और सभ्यता</span></div>
+
+</div>
+
+
+</div>
+<!-- Topic 28: ऐतिहासिक स्मारक एवं उनके निर्माता (Historical Monuments & Their Builders) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 28: ऐतिहासिक स्मारक एवं उनके निर्माता</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> ताजमहल का निर्माण किसने करवाया था?<br><span class="arrow">→</span><span class="ans-text">शाहजहाँ</span></div>
+
+  <div class="question"><span class="num">2.</span> ताजमहल का निर्माण किसकी स्मृति में किया गया था?<br><span class="arrow">→</span><span class="ans-text">मुमताज़ महल</span></div>
+
+  <div class="question"><span class="num">3.</span> कुतुब मीनार का निर्माण किस शासक ने प्रारंभ कराया था?<br><span class="arrow">→</span><span class="ans-text">कुतुबुद्दीन ऐबक</span></div>
+
+  <div class="question"><span class="num">4.</span> कुतुब मीनार का निर्माण किस शासक ने पूर्ण कराया था?<br><span class="arrow">→</span><span class="ans-text">इल्तुतमिश</span></div>
+
+  <div class="question"><span class="num">5.</span> लाल किला (दिल्ली) का निर्माण किसने करवाया था?<br><span class="arrow">→</span><span class="ans-text">शाहजहाँ</span></div>
+
+  <div class="question"><span class="num">6.</span> लाल किला किस नगर में स्थित है?<br><span class="arrow">→</span><span class="ans-text">दिल्ली</span></div>
+
+  <div class="question"><span class="num">7.</span> हुमायूँ का मकबरा किसने बनवाया था?<br><span class="arrow">→</span><span class="ans-text">हमीदा बानो बेगम</span></div>
+
+  <div class="question"><span class="num">8.</span> हुमायूँ का मकबरा किस नगर में स्थित है?<br><span class="arrow">→</span><span class="ans-text">दिल्ली</span></div>
+
+  <div class="question"><span class="num">9.</span> फतेहपुर सीकरी का निर्माण किस मुगल शासक ने करवाया था?<br><span class="arrow">→</span><span class="ans-text">अकबर</span></div>
+
+  <div class="question"><span class="num">10.</span> बुलंद दरवाज़ा का निर्माण किसने करवाया था?<br><span class="arrow">→</span><span class="ans-text">अकबर</span></div>
+
+  <div class="question"><span class="num">11.</span> चारमीनार का निर्माण किस शासक ने करवाया था?<br><span class="arrow">→</span><span class="ans-text">मुहम्मद क़ुली क़ुतुब शाह</span></div>
+
+  <div class="question"><span class="num">12.</span> चारमीनार कहाँ स्थित है?<br><span class="arrow">→</span><span class="ans-text">हैदराबाद</span></div>
+
+  <div class="question"><span class="num">13.</span> गोल गुम्बज का निर्माण किसने करवाया था?<br><span class="arrow">→</span><span class="ans-text">मुहम्मद आदिल शाह</span></div>
+
+  <div class="question"><span class="num">14.</span> गोल गुम्बज किस नगर में स्थित है?<br><span class="arrow">→</span><span class="ans-text">बीजापुर</span></div>
+
+  <div class="question"><span class="num">15.</span> कोणार्क का सूर्य मंदिर किस राज्य में स्थित है?<br><span class="arrow">→</span><span class="ans-text">ओडिशा</span></div>
+
+  <div class="question"><span class="num">16.</span> कोणार्क सूर्य मंदिर का निर्माण किसने करवाया था?<br><span class="arrow">→</span><span class="ans-text">नरसिंहदेव प्रथम</span></div>
+
+  <div class="question"><span class="num">17.</span> बृहदेश्वर मंदिर का निर्माण किसने करवाया था?<br><span class="arrow">→</span><span class="ans-text">राजराज चोल</span></div>
+
+  <div class="question"><span class="num">18.</span> बृहदेश्वर मंदिर कहाँ स्थित है?<br><span class="arrow">→</span><span class="ans-text">तंजावुर</span></div>
+
+  <div class="question"><span class="num">19.</span> खजुराहो के मंदिर किस वंश द्वारा बनवाए गए थे?<br><span class="arrow">→</span><span class="ans-text">चंदेल वंश</span></div>
+
+  <div class="question"><span class="num">20.</span> खजुराहो के मंदिर किस राज्य में स्थित हैं?<br><span class="arrow">→</span><span class="ans-text">मध्य प्रदेश</span></div>
+
+  <div class="question"><span class="num">21.</span> सांची स्तूप का निर्माण किस शासक ने करवाया था?<br><span class="arrow">→</span><span class="ans-text">अशोक</span></div>
+
+  <div class="question"><span class="num">22.</span> सांची स्तूप किस राज्य में स्थित है?<br><span class="arrow">→</span><span class="ans-text">मध्य प्रदेश</span></div>
+
+  <div class="question"><span class="num">23.</span> अजंता की गुफाएँ किस राज्य में स्थित हैं?<br><span class="arrow">→</span><span class="ans-text">महाराष्ट्र</span></div>
+
+  <div class="question"><span class="num">24.</span> एलोरा की गुफाएँ किस राज्य में स्थित हैं?<br><span class="arrow">→</span><span class="ans-text">महाराष्ट्र</span></div>
+
+  <div class="question"><span class="num">25.</span> कैलाश मंदिर किस गुफा समूह में स्थित है?<br><span class="arrow">→</span><span class="ans-text">एलोरा</span></div>
+
+  <div class="question"><span class="num">26.</span> महाबलीपुरम के रथ किस वंश के समय बने?<br><span class="arrow">→</span><span class="ans-text">पल्लव वंश</span></div>
+
+  <div class="question"><span class="num">27.</span> महाबलीपुरम किस राज्य में स्थित है?<br><span class="arrow">→</span><span class="ans-text">तमिलनाडु</span></div>
+
+  <div class="question"><span class="num">28.</span> विक्टोरिया मेमोरियल किस नगर में स्थित है?<br><span class="arrow">→</span><span class="ans-text">कोलकाता</span></div>
+
+  <div class="question"><span class="num">29.</span> विक्टोरिया मेमोरियल का निर्माण किसके सम्मान में किया गया था?<br><span class="arrow">→</span><span class="ans-text">महारानी विक्टोरिया</span></div>
+
+  <div class="question"><span class="num">30.</span> ऐतिहासिक स्मारकों एवं उनके निर्माताओं का अध्ययन भारतीय इतिहास को समझने में क्यों सहायक है?<br><span class="arrow">→</span><span class="ans-text">ये विभिन्न कालों की राजनीतिक शक्ति, कला शैली और शासकों की रुचि को दर्शाते हैं</span></div>
+</div>
+<!-- Topic 29: विश्व युद्ध (World War–I & World War–II) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 29: विश्व युद्ध (World War–I & II)</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> प्रथम विश्व युद्ध किस वर्ष प्रारंभ हुआ था?<br><span class="arrow">→</span><span class="ans-text">1914 ईस्वी</span></div>
+
+  <div class="question"><span class="num">2.</span> प्रथम विश्व युद्ध किस वर्ष समाप्त हुआ था?<br><span class="arrow">→</span><span class="ans-text">1918 ईस्वी</span></div>
+
+  <div class="question"><span class="num">3.</span> प्रथम विश्व युद्ध का तात्कालिक कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">आर्कड्यूक फ्रांज फर्डिनेंड की हत्या</span></div>
+
+  <div class="question"><span class="num">4.</span> आर्कड्यूक फ्रांज फर्डिनेंड की हत्या कहाँ हुई थी?<br><span class="arrow">→</span><span class="ans-text">सारायेवो</span></div>
+
+  <div class="question"><span class="num">5.</span> प्रथम विश्व युद्ध में मित्र राष्ट्रों का नेतृत्व किसने किया?<br><span class="arrow">→</span><span class="ans-text">ब्रिटेन, फ्रांस और रूस</span></div>
+
+  <div class="question"><span class="num">6.</span> प्रथम विश्व युद्ध में धुरी राष्ट्रों का नेतृत्व किसने किया?<br><span class="arrow">→</span><span class="ans-text">जर्मनी, ऑस्ट्रिया-हंगरी</span></div>
+
+  <div class="question"><span class="num">7.</span> प्रथम विश्व युद्ध के बाद कौन-सी संधि हुई थी?<br><span class="arrow">→</span><span class="ans-text">वर्साय की संधि</span></div>
+
+  <div class="question"><span class="num">8.</span> वर्साय की संधि किस देश के साथ की गई थी?<br><span class="arrow">→</span><span class="ans-text">जर्मनी</span></div>
+
+  <div class="question"><span class="num">9.</span> प्रथम विश्व युद्ध के बाद किस अंतरराष्ट्रीय संस्था की स्थापना हुई?<br><span class="arrow">→</span><span class="ans-text">राष्ट्र संघ</span></div>
+
+  <div class="question"><span class="num">10.</span> द्वितीय विश्व युद्ध किस वर्ष प्रारंभ हुआ था?<br><span class="arrow">→</span><span class="ans-text">1939 ईस्वी</span></div>
+
+  <div class="question"><span class="num">11.</span> द्वितीय विश्व युद्ध किस घटना से प्रारंभ हुआ?<br><span class="arrow">→</span><span class="ans-text">पोलैंड पर जर्मनी का आक्रमण</span></div>
+
+  <div class="question"><span class="num">12.</span> द्वितीय विश्व युद्ध में धुरी राष्ट्र कौन-से थे?<br><span class="arrow">→</span><span class="ans-text">जर्मनी, इटली और जापान</span></div>
+
+  <div class="question"><span class="num">13.</span> द्वितीय विश्व युद्ध में मित्र राष्ट्र कौन-से थे?<br><span class="arrow">→</span><span class="ans-text">ब्रिटेन, फ्रांस, रूस और अमेरिका</span></div>
+
+  <div class="question"><span class="num">14.</span> द्वितीय विश्व युद्ध में अमेरिका कब शामिल हुआ?<br><span class="arrow">→</span><span class="ans-text">1941 ईस्वी</span></div>
+
+  <div class="question"><span class="num">15.</span> अमेरिका के युद्ध में प्रवेश का तात्कालिक कारण क्या था?<br><span class="arrow">→</span><span class="ans-text">पर्ल हार्बर पर जापानी हमला</span></div>
+
+  <div class="question"><span class="num">16.</span> द्वितीय विश्व युद्ध के दौरान जर्मनी का शासक कौन था?<br><span class="arrow">→</span><span class="ans-text">हिटलर</span></div>
+
+  <div class="question"><span class="num">17.</span> द्वितीय विश्व युद्ध के दौरान इटली का शासक कौन था?<br><span class="arrow">→</span><span class="ans-text">मुसोलिनी</span></div>
+
+  <div class="question"><span class="num">18.</span> द्वितीय विश्व युद्ध के दौरान जापान का शासक कौन था?<br><span class="arrow">→</span><span class="ans-text">सम्राट हिरोहितो</span></div>
+
+  <div class="question"><span class="num">19.</span> द्वितीय विश्व युद्ध में हिरोशिमा पर परमाणु बम कब गिराया गया?<br><span class="arrow">→</span><span class="ans-text">6 अगस्त 1945</span></div>
+
+  <div class="question"><span class="num">20.</span> नागासाकी पर परमाणु बम कब गिराया गया?<br><span class="arrow">→</span><span class="ans-text">9 अगस्त 1945</span></div>
+
+  <div class="question"><span class="num">21.</span> द्वितीय विश्व युद्ध किस वर्ष समाप्त हुआ था?<br><span class="arrow">→</span><span class="ans-text">1945 ईस्वी</span></div>
+
+  <div class="question"><span class="num">22.</span> द्वितीय विश्व युद्ध के बाद कौन-सी अंतरराष्ट्रीय संस्था बनी?<br><span class="arrow">→</span><span class="ans-text">संयुक्त राष्ट्र संघ (UNO)</span></div>
+
+  <div class="question"><span class="num">23.</span> संयुक्त राष्ट्र संघ की स्थापना कब हुई?<br><span class="arrow">→</span><span class="ans-text">24 अक्टूबर 1945</span></div>
+
+  <div class="question"><span class="num">24.</span> संयुक्त राष्ट्र संघ का मुख्यालय कहाँ स्थित है?<br><span class="arrow">→</span><span class="ans-text">न्यूयॉर्क</span></div>
+
+  <div class="question"><span class="num">25.</span> प्रथम विश्व युद्ध का भारत पर क्या प्रभाव पड़ा?<br><span class="arrow">→</span><span class="ans-text">राष्ट्रीय आंदोलन को गति मिली</span></div>
+
+  <div class="question"><span class="num">26.</span> द्वितीय विश्व युद्ध का भारत पर क्या प्रभाव पड़ा?<br><span class="arrow">→</span><span class="ans-text">भारत छोड़ो आंदोलन की पृष्ठभूमि बनी</span></div>
+
+  <div class="question"><span class="num">27.</span> द्वितीय विश्व युद्ध के बाद कौन-सा वैश्विक संघर्ष प्रारंभ हुआ?<br><span class="arrow">→</span><span class="ans-text">शीत युद्ध</span></div>
+
+  <div class="question"><span class="num">28.</span> शीत युद्ध किन दो महाशक्तियों के बीच था?<br><span class="arrow">→</span><span class="ans-text">अमेरिका और सोवियत संघ</span></div>
+
+  <div class="question"><span class="num">29.</span> प्रथम विश्व युद्ध का प्रमुख दीर्घकालिक परिणाम क्या था?<br><span class="arrow">→</span><span class="ans-text">यूरोप की राजनीतिक व्यवस्था में परिवर्तन</span></div>
+
+  <div class="question"><span class="num">30.</span> प्रथम और द्वितीय विश्व युद्धों का वैश्विक इतिहास में क्या महत्व माना जाता है?<br><span class="arrow">→</span><span class="ans-text">इन युद्धों ने अंतरराष्ट्रीय राजनीति, शक्ति संतुलन और नए संगठनों को जन्म दिया</span></div>
+
+</div>
+
+</div>
+<!-- Topic 30: भारतीय प्रेस एवं समाचार पत्रों का इतिहास (History of Indian Press & Newspapers) -->
+
+<div class="topic-box">
+  <div class="topic-title">Topic 30: भारतीय प्रेस एवं समाचार पत्रों का इतिहास</div>
+</div>
+
+<div class="container">
+
+  <div class="question"><span class="num">1.</span> भारत में पहला समाचार पत्र कौन-सा माना जाता है?<br><span class="arrow">→</span><span class="ans-text">हिकीज़ बंगाल गजट</span></div>
+
+  <div class="question"><span class="num">2.</span> हिकीज़ बंगाल गजट की शुरुआत किसने की थी?<br><span class="arrow">→</span><span class="ans-text">जेम्स ऑगस्टस हिकी</span></div>
+
+  <div class="question"><span class="num">3.</span> हिकीज़ बंगाल गजट का प्रकाशन किस वर्ष शुरू हुआ था?<br><span class="arrow">→</span><span class="ans-text">1780 ईस्वी</span></div>
+
+  <div class="question"><span class="num">4.</span> भारत में पहला हिंदी समाचार पत्र कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">उदंत मार्तंड</span></div>
+
+  <div class="question"><span class="num">5.</span> उदंत मार्तंड का प्रकाशन कहाँ से हुआ था?<br><span class="arrow">→</span><span class="ans-text">कलकत्ता</span></div>
+
+  <div class="question"><span class="num">6.</span> उदंत मार्तंड का प्रकाशन किस वर्ष शुरू हुआ था?<br><span class="arrow">→</span><span class="ans-text">1826 ईस्वी</span></div>
+
+  <div class="question"><span class="num">7.</span> भारत में पहला उर्दू समाचार पत्र कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">जाम-ए-जहाँनुमा</span></div>
+
+  <div class="question"><span class="num">8.</span> जाम-ए-जहाँनुमा का प्रकाशन कहाँ से हुआ था?<br><span class="arrow">→</span><span class="ans-text">कलकत्ता</span></div>
+
+  <div class="question"><span class="num">9.</span> भारतीय प्रेस को नियंत्रित करने के लिए पहला कानून कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">लाइसेंसिंग रेगुलेशन, 1823</span></div>
+
+  <div class="question"><span class="num">10.</span> लाइसेंसिंग रेगुलेशन 1823 किस गवर्नर-जनरल के समय लागू हुआ?<br><span class="arrow">→</span><span class="ans-text">जॉन एडम्स</span></div>
+
+  <div class="question"><span class="num">11.</span> प्रेस पर नियंत्रण समाप्त करने वाला गवर्नर-जनरल कौन था?<br><span class="arrow">→</span><span class="ans-text">चार्ल्स मेटकाफ</span></div>
+
+  <div class="question"><span class="num">12.</span> चार्ल्स मेटकाफ को किस नाम से जाना जाता है?<br><span class="arrow">→</span><span class="ans-text">भारतीय प्रेस का मुक्तिदाता</span></div>
+
+  <div class="question"><span class="num">13.</span> वर्नाक्युलर प्रेस एक्ट किस वर्ष लागू किया गया था?<br><span class="arrow">→</span><span class="ans-text">1878 ईस्वी</span></div>
+
+  <div class="question"><span class="num">14.</span> वर्नाक्युलर प्रेस एक्ट किस वायसराय के समय लागू हुआ?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड लिटन</span></div>
+
+  <div class="question"><span class="num">15.</span> वर्नाक्युलर प्रेस एक्ट का मुख्य उद्देश्य क्या था?<br><span class="arrow">→</span><span class="ans-text">भारतीय भाषाओं के प्रेस पर नियंत्रण</span></div>
+
+  <div class="question"><span class="num">16.</span> वर्नाक्युलर प्रेस एक्ट का विरोध किसने किया था?<br><span class="arrow">→</span><span class="ans-text">भारतीय राष्ट्रवादियों ने</span></div>
+
+  <div class="question"><span class="num">17.</span> वर्नाक्युलर प्रेस एक्ट को किसने समाप्त किया?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड रिपन</span></div>
+
+  <div class="question"><span class="num">18.</span> भारतीय राष्ट्रवाद के प्रसार में प्रेस की क्या भूमिका थी?<br><span class="arrow">→</span><span class="ans-text">राष्ट्रीय चेतना का प्रसार</span></div>
+
+  <div class="question"><span class="num">19.</span> ‘केसरी’ और ‘मराठा’ समाचार पत्र किसने शुरू किए थे?<br><span class="arrow">→</span><span class="ans-text">बाल गंगाधर तिलक</span></div>
+
+  <div class="question"><span class="num">20.</span> ‘हिंदुस्तान’ और ‘इंडियन मिरर’ किससे संबंधित थे?<br><span class="arrow">→</span><span class="ans-text">राष्ट्रीय आंदोलन से</span></div>
+
+  <div class="question"><span class="num">21.</span> ‘अमृत बाज़ार पत्रिका’ का प्रकाशन किस भाषा में शुरू हुआ था?<br><span class="arrow">→</span><span class="ans-text">बांग्ला</span></div>
+
+  <div class="question"><span class="num">22.</span> अमृत बाज़ार पत्रिका के संस्थापक कौन थे?<br><span class="arrow">→</span><span class="ans-text">सिसिर कुमार घोष</span></div>
+
+  <div class="question"><span class="num">23.</span> अमृत बाज़ार पत्रिका ने अंग्रेजी में प्रकाशन क्यों शुरू किया?<br><span class="arrow">→</span><span class="ans-text">वर्नाक्युलर प्रेस एक्ट से बचने के लिए</span></div>
+
+  <div class="question"><span class="num">24.</span> भारतीय प्रेस ने स्वतंत्रता आंदोलन में क्या योगदान दिया?<br><span class="arrow">→</span><span class="ans-text">जन-जागरण और जनमत निर्माण</span></div>
+
+  <div class="question"><span class="num">25.</span> भारत में प्रेस की स्वतंत्रता का महत्व क्या है?<br><span class="arrow">→</span><span class="ans-text">लोकतंत्र की रक्षा</span></div>
+
+  <div class="question"><span class="num">26.</span> प्रेस पर नियंत्रण से संबंधित 1910 का अधिनियम कौन-सा था?<br><span class="arrow">→</span><span class="ans-text">भारतीय प्रेस अधिनियम, 1910</span></div>
+
+  <div class="question"><span class="num">27.</span> भारतीय प्रेस अधिनियम 1910 किस वायसराय के समय लागू हुआ?<br><span class="arrow">→</span><span class="ans-text">लॉर्ड मिंटो द्वितीय</span></div>
+
+  <div class="question"><span class="num">28.</span> भारतीय प्रेस ने किस आंदोलन के दौरान सबसे सक्रिय भूमिका निभाई?<br><span class="arrow">→</span><span class="ans-text">स्वदेशी और असहयोग आंदोलन</span></div>
+
+  <div class="question"><span class="num">29.</span> स्वतंत्रता के बाद भारतीय प्रेस की भूमिका क्या रही?<br><span class="arrow">→</span><span class="ans-text">लोकतांत्रिक निगरानी</span></div>
+
+  <div class="question"><span class="num">30.</span> भारतीय राष्ट्रीय आंदोलन में प्रेस और समाचार पत्रों की भूमिका क्यों ऐतिहासिक रूप से महत्वपूर्ण मानी जाती है?<br><span class="arrow">→</span><span class="ans-text">प्रेस ने ब्रिटिश नीतियों का विरोध कर राष्ट्रीय चेतना और जनमत का निर्माण किया</span></div>
+
+</div>
+
+
+</div>
+
+    </div>
+
+    <div class="footer">
+ <!-- ==================== FINAL THANK YOU MESSAGE (NO PHOTO) ==================== -->
+<div style="text-align:center; margin: 120px 0 80px 0; padding: 60px 20px; background: linear-gradient(135deg, #e3f2fd, #bbdefb); border-radius: 40px; box-shadow: 0 25px 60px rgba(0,0,0,0.25);">
+    <h1 style="font-size: 5.5rem; color: #0d47a1; font-weight: 900; margin: 0; text-shadow: 5px 5px 15px rgba(0,0,0,0.3);">
+        THANK YOU
+    </h1>
+    <h2 style="font-size: 4.5rem; color: #ff5722; font-weight: 900; margin: 20px 0 0 0; text-shadow: 4px 4px 12px rgba(0,0,0,0.3);">
+        FOR WATCHING!
+    </h2>
+    <p style="font-size: 2.8rem; color: #0d47a1; margin: 40px 0 20px 0; font-weight: bold;">
+        BEST STUDY NOTES
+    </p>
+    <p style="font-size: 2rem; color: #ff5722; margin: 10px 0;">
+        30 Topics × 1000+ Most Important Questions
+    </p>
+    <p style="font-size: 2.2rem; color: #1976d2; margin: 30px 0 0 0; font-weight: bold;">
+        Like • Share • Subscribe
+    </p>
+    <p style="font-size: 2rem; color: #0d47a1; margin-top: 20px;">
+        All the very best for your exams! You will definitely top!
+    </p>
+</div>
+<div style="text-align:center; padding: 40px; font-size: 1.8rem; color: #0d47a1; background: #fff; margin: 50px auto; max-width: 900px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+    <strong>Project 100% Complete – 1000+ Questions Ready!</strong><br>
+    Made with love for SSC • Banking • Railway • UPSC • Defence aspirants
+</div>
+<!-- ==================== FULL PROJECT COMPLETE ==================== -->
+</body>
+</html>
